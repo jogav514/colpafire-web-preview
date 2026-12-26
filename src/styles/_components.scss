@@ -409,6 +409,64 @@
   color: var(--text-body);
 }
 
+/* Patrón responsive móvil (<= 767px) para banners superiores con fotografía */
+@media (max-width: 767px) {
+  .hero-responsive {
+    display: flex;
+    flex-direction: column;
+    padding-top: 0 !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  .hero-responsive__bg {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: var(--hero-mobile-pos, center center) !important;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .hero-responsive__overlay {
+    display: none !important;
+  }
+
+  .hero-responsive__body {
+    padding-top: 1.5rem;
+  }
+
+  .hero-responsive__title {
+    font-size: 1.75rem !important;
+    line-height: 1.18 !important;
+  }
+
+  .hero-responsive__sub {
+    font-size: 0.92rem !important;
+    line-height: 1.62 !important;
+  }
+
+  .hero-responsive__actions {
+    width: 100%;
+
+    .btn {
+      width: 100%;
+    }
+  }
+
+  .hero-responsive__showcase {
+    padding: 1rem !important;
+    gap: 0.75rem !important;
+    margin-top: 0.5rem;
+
+    img {
+      max-height: 9.5rem !important;
+    }
+  }
+}
+
 /* Textura técnica sutil para bandas oscuras (reproducible en CSS de Elementor) */
 .bg-tech-grid {
   background-image:

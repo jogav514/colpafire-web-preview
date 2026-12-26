@@ -13,6 +13,7 @@ interface DynamicHeroSlide {
   secondaryCta: { label: string; route: string };
   imageUrl: string;
   imageAlt: string;
+  mobilePos: string;
   highlightTag: string;
   highlightDetail: string;
 }
@@ -30,6 +31,7 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
     secondaryCta: { label: 'Conocer a COLPA', route: '/nosotros' },
     imageUrl: 'assets/images/editorial/hero-colpa-industrial.jpg',
     imageAlt: 'Especialista industrial revisando sistemas modernos de supresión contra incendios',
+    mobilePos: '68% 24%',
     highlightTag: 'Enfoque integral',
     highlightDetail: 'Diagnóstico · Suministro · Capacitación · Soporte',
   },
@@ -45,6 +47,7 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
     secondaryCta: { label: 'Solicitar cotización', route: '/contacto' },
     imageUrl: 'assets/images/editorial/hero-f500-action.jpg',
     imageAlt: 'Brigadista industrial controlando incendio de hidrocarburos con chorro encapsulador limpio',
+    mobilePos: '74% 48%',
     highlightTag: 'Desempeño verificado',
     highlightDetail: '≈ 97 % menos humo y carcinógenos · 0 % PFAS',
   },
@@ -60,6 +63,7 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
     secondaryCta: { label: 'Cotizar protección', route: '/contacto' },
     imageUrl: 'assets/images/editorial/hero-bonpet-localized.jpg',
     imageAlt: 'Cocina industrial en acero inoxidable con ampolla térmica de protección localizada autónoma',
+    mobilePos: '76% 32%',
     highlightTag: 'Respuesta limpia',
     highlightDetail: 'Activación térmica 85 °C · 5 años sin mantenimiento en ampollas',
   },
@@ -76,21 +80,23 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
       aria-roledescription="carousel"
       aria-label="Propuestas comerciales destacadas de COLPA"
     >
-      <!-- Fondo fotográfico dinámico con transición suave -->
-      @for (s of slides; track s.id; let idx = $index) {
-        <div
-          class="hero-carousel__bg-layer"
-          [class.hero-carousel__bg-layer--active]="activeIndex() === idx"
-          aria-hidden="true"
-        >
-          <img
-            [src]="s.imageUrl"
-            [alt]="s.imageAlt"
-            class="hero-carousel__bg-img"
-            [attr.loading]="idx === 0 ? 'eager' : 'lazy'"
-          />
-        </div>
-      }
+      <!-- Escenario fotográfico: fondo completo en escritorio, apilado 16:10 arriba en móvil (<= 767px) -->
+      <div class="hero-carousel__stage" aria-hidden="true">
+        @for (s of slides; track s.id; let idx = $index) {
+          <div
+            class="hero-carousel__bg-layer"
+            [class.hero-carousel__bg-layer--active]="activeIndex() === idx"
+          >
+            <img
+              [src]="s.imageUrl"
+              [alt]="s.imageAlt"
+              class="hero-carousel__bg-img"
+              [style.--slide-mobile-pos]="s.mobilePos"
+              [attr.loading]="idx === 0 ? 'eager' : 'lazy'"
+            />
+          </div>
+        }
+      </div>
 
       <!-- Overlay luminoso y direccional (protege contraste del texto sin apagar la foto) -->
       <div class="hero-carousel__overlay" aria-hidden="true"></div>
@@ -202,6 +208,12 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
         overflow: hidden;
         background-color: var(--surface-forest);
         color: var(--color-white);
+      }
+
+      .hero-carousel__stage {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
       }
 
       .hero-carousel__bg-layer {
@@ -438,6 +450,60 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
 
       .trust-item__icon {
         color: var(--color-brand-gold);
+      }
+
+      /* Responsive móvil (<= 767px): imagen limpia arriba 16:10 + bloque oscuro debajo sin solapamientos */
+      @media (max-width: 767px) {
+        .hero-carousel__stage {
+          position: relative;
+          inset: auto;
+          width: 100%;
+          aspect-ratio: 16 / 10;
+          overflow: hidden;
+        }
+
+        .hero-carousel__bg-img {
+          object-position: var(--slide-mobile-pos, center center);
+        }
+
+        .hero-carousel__overlay {
+          display: none;
+        }
+
+        .hero-carousel__grid {
+          min-height: auto;
+          padding-block: 1.5rem 2rem;
+          gap: 1.25rem;
+        }
+
+        .hero-carousel__title {
+          font-size: 1.7rem;
+          line-height: 1.18;
+        }
+
+        .hero-carousel__desc {
+          font-size: 0.92rem;
+          margin-top: 0.75rem;
+        }
+
+        .hero-carousel__actions {
+          margin-top: 1.25rem;
+          width: 100%;
+
+          .btn {
+            width: 100%;
+          }
+        }
+
+        .hero-highlight-card {
+          max-width: 100%;
+          width: 100%;
+        }
+
+        .hero-controls {
+          width: 100%;
+          justify-content: space-between;
+        }
       }
     `,
   ],

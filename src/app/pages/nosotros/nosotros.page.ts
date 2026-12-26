@@ -11,19 +11,19 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <!-- Banner editorial fotográfico alineado estrictamente a .site-container -->
-    <section class="about-hero">
+    <section class="about-hero hero-responsive" style="--hero-mobile-pos: 62% 24%">
       <img
         src="assets/images/editorial/nosotros-ingenieria.jpg"
         alt="Equipo de ingeniería técnica evaluando soluciones sostenibles de seguridad industrial"
-        class="about-hero__bg"
+        class="about-hero__bg hero-responsive__bg"
         loading="eager"
       />
-      <div class="about-hero__overlay" aria-hidden="true"></div>
-      <div class="site-container about-hero__inner">
+      <div class="about-hero__overlay hero-responsive__overlay" aria-hidden="true"></div>
+      <div class="site-container about-hero__inner hero-responsive__body">
         <div class="about-hero__content">
           <span class="about-hero__eyebrow">{{ data.eyebrow }}</span>
-          <h1 class="about-hero__title">{{ data.headline }}</h1>
-          <p class="about-hero__sub">
+          <h1 class="about-hero__title hero-responsive__title">{{ data.headline }}</h1>
+          <p class="about-hero__sub hero-responsive__sub">
             Combinamos capacidad técnica, seguridad operativa y responsabilidad ambiental para proteger personas, activos y continuidad empresarial en Colombia.
           </p>
         </div>

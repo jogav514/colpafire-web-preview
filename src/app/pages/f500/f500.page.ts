@@ -13,20 +13,20 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <!-- Banner luminoso científico-industrial F-500 EA -->
-    <section class="f500-hero">
+    <section class="f500-hero hero-responsive" style="--hero-mobile-pos: 74% 48%">
       <img
         src="assets/images/editorial/hero-f500-action.jpg"
         alt="Brigadista industrial aplicando tecnología encapsuladora limpia contra incendios"
-        class="f500-hero__bg"
+        class="f500-hero__bg hero-responsive__bg"
         loading="eager"
       />
-      <div class="f500-hero__overlay" aria-hidden="true"></div>
+      <div class="f500-hero__overlay hero-responsive__overlay" aria-hidden="true"></div>
 
-      <div class="site-container f500-hero__grid">
+      <div class="site-container f500-hero__grid hero-responsive__body">
         <div class="f500-hero__copy">
           <span class="f500-hero__eyebrow">{{ data.eyebrow }}</span>
-          <h1 class="f500-hero__title">F-500 EA: ciencia molecular para extinción sin flúor</h1>
-          <p class="f500-hero__sub">{{ data.intro }}</p>
+          <h1 class="f500-hero__title hero-responsive__title">F-500 EA: ciencia molecular para extinción sin flúor</h1>
+          <p class="f500-hero__sub hero-responsive__sub">{{ data.intro }}</p>
 
           <div class="f500-hero__badges">
             @for (b of data.badges; track b) {
@@ -34,7 +34,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             }
           </div>
 
-          <div class="f500-hero__actions">
+          <div class="f500-hero__actions hero-responsive__actions">
             <a routerLink="/contacto" class="btn btn--pill btn--gold">
               <span>Cotizar F-500 EA</span>
               <app-icon name="arrow-right" [size]="15" />
@@ -51,7 +51,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
           </div>
         </div>
 
-        <div class="f500-hero__showcase">
+        <div class="f500-hero__showcase hero-responsive__showcase">
           <img
             src="assets/images/products/f500-concentrado.png"
             alt="Bidón oficial concentrado HCT F-500 EA cULus Classified"

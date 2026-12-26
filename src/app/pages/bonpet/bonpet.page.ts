@@ -12,16 +12,16 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <!-- Banner arquitectónico europeo alineado estrictamente a .site-container -->
-    <section class="bonpet-hero">
+    <section class="bonpet-hero hero-responsive" style="--hero-mobile-pos: 76% 32%">
       <img
         src="assets/images/editorial/hero-bonpet-localized.jpg"
         alt="Cocina industrial moderna protegida con dispositivo autónomo de extinción localizada"
-        class="bonpet-hero__bg"
+        class="bonpet-hero__bg hero-responsive__bg"
         loading="eager"
       />
-      <div class="bonpet-hero__overlay" aria-hidden="true"></div>
+      <div class="bonpet-hero__overlay hero-responsive__overlay" aria-hidden="true"></div>
 
-      <div class="site-container bonpet-hero__inner">
+      <div class="site-container bonpet-hero__inner hero-responsive__body">
         <div class="bonpet-hero__content">
           <div class="bonpet-hero__brand-row">
             <div class="bonpet-logo-pill">
@@ -30,8 +30,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             <span class="bonpet-hero__eyebrow">{{ data.eyebrow }}</span>
           </div>
 
-          <h1 class="bonpet-hero__title">Protección localizada autónoma 24/7 sin falsas alarmas</h1>
-          <p class="bonpet-hero__sub">{{ data.intro }}</p>
+          <h1 class="bonpet-hero__title hero-responsive__title">Protección localizada autónoma 24/7 sin falsas alarmas</h1>
+          <p class="bonpet-hero__sub hero-responsive__sub">{{ data.intro }}</p>
 
           <div class="bonpet-hero__badges">
             @for (badge of data.badges; track badge) {
@@ -39,7 +39,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             }
           </div>
 
-          <div class="bonpet-hero__actions">
+          <div class="bonpet-hero__actions hero-responsive__actions">
             <a routerLink="/contacto" class="btn btn--pill btn--orange">
               <span>Cotizar protección Bonpet</span>
               <app-icon name="arrow-right" [size]="15" />

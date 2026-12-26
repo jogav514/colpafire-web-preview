@@ -69,6 +69,21 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
         line-height: 1.65;
         color: var(--text-body);
       }
+
+      @media (max-width: 767px) {
+        .page-banner {
+          padding-block: 2rem 1.85rem;
+        }
+
+        .page-banner__title {
+          font-size: 1.68rem;
+          line-height: 1.2;
+        }
+
+        .page-banner__subtitle {
+          font-size: 0.92rem;
+        }
+      }
     `,
   ],
 })

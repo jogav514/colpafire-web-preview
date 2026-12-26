@@ -233,6 +233,10 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         gap: var(--space-2);
         font-size: 11.5px;
         color: var(--text-muted);
+
+        @media (max-width: 767px) {
+          padding-bottom: 4.5rem;
+        }
       }
 
       .site-footer__schedule {

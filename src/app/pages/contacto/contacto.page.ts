@@ -128,6 +128,21 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         color: rgba(255, 255, 255, 0.86);
       }
 
+      @media (max-width: 767px) {
+        .contact-hero {
+          padding-block: 2.25rem 2rem;
+        }
+
+        .contact-hero__title {
+          font-size: 1.72rem;
+          line-height: 1.2;
+        }
+
+        .contact-hero__sub {
+          font-size: 0.92rem;
+        }
+      }
+
       .contact-section {
         padding-block: var(--space-14);
         background-color: var(--surface-subtle);
