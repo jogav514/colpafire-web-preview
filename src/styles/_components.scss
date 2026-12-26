@@ -1,0 +1,435 @@
+/* ==========================================================================
+   COMPONENTES UI REUTILIZABLES — SISTEMA DE DISEÑO COLPA
+   Mapeables a widgets nativos de Elementor (Botones, Tarjetas, Badges, Tablas)
+   ========================================================================== */
+
+.card-elevate {
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-fast);
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-elevate);
+  }
+}
+
+/* Tarjeta con borde degradado verde-dorado oficial del catálogo COLPA */
+.card-brand-outline {
+  position: relative;
+  background:
+    linear-gradient(var(--color-white), var(--color-white)) padding-box,
+    var(--gradient-brand) border-box;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-xl);
+}
+
+/* Encabezados de sección consistentes */
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-brand-green);
+}
+
+.section-eyebrow--orange {
+  color: var(--color-brand-orange);
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-3xl);
+  line-height: 1.18;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+
+  @media (min-width: 768px) {
+    font-size: var(--text-4xl);
+  }
+}
+
+.section-lead {
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--text-body);
+}
+
+.section-intro {
+  text-align: center;
+  max-width: 44rem;
+  margin: 0 auto var(--space-10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Botones */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  line-height: 1.25;
+  padding: 0.78rem 1.6rem;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-base);
+  white-space: nowrap;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.btn--pill {
+  border-radius: var(--radius-full);
+  padding: 0.8rem 1.85rem;
+}
+
+.btn--sm {
+  font-size: var(--text-xs);
+  padding: 0.6rem 1.25rem;
+}
+
+.btn--primary {
+  background-color: var(--color-brand-green);
+  color: var(--color-white);
+  box-shadow: var(--shadow-brand);
+
+  &:hover {
+    background-color: var(--color-brand-green-dark);
+    transform: translateY(-1px);
+  }
+}
+
+.btn--gold {
+  background: var(--gradient-gold-cta);
+  color: var(--color-brand-black);
+  font-weight: 700;
+  box-shadow: var(--shadow-gold);
+
+  &:hover {
+    filter: brightness(1.04);
+    transform: translateY(-1px);
+  }
+}
+
+.btn--orange {
+  background-color: var(--color-brand-orange);
+  color: var(--color-white);
+  box-shadow: var(--shadow-orange);
+
+  &:hover {
+    background-color: var(--color-brand-orange-dark);
+    transform: translateY(-1px);
+  }
+}
+
+.btn--outline-brand {
+  background-color: var(--color-white);
+  color: var(--color-brand-green-dark);
+  border: 1.5px solid var(--color-brand-green);
+
+  &:hover {
+    background-color: var(--color-brand-green-soft);
+    transform: translateY(-1px);
+  }
+}
+
+.btn--outline-white {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--color-white);
+  border: 1.5px solid rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(4px);
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.24);
+  }
+}
+
+.btn--dark {
+  background-color: var(--color-slate-900);
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+
+  &:hover {
+    background-color: var(--color-brand-green-dark);
+    box-shadow: var(--shadow-brand);
+  }
+}
+
+.btn--dark-to-brand {
+  background: var(--gradient-gold-cta);
+  color: var(--color-brand-black);
+  font-weight: 700;
+  box-shadow: var(--shadow-gold);
+
+  &:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+  }
+}
+
+.btn--ghost-light {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--color-white);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(4px);
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.24);
+  }
+}
+
+.btn--whatsapp {
+  background-color: var(--color-whatsapp);
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+
+  &:hover {
+    background-color: var(--color-whatsapp-dark);
+    box-shadow: var(--shadow-md);
+  }
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.badge--green-soft {
+  background-color: var(--color-brand-green-soft);
+  color: var(--color-brand-green-dark);
+  border: 1px solid var(--color-brand-green-border);
+}
+
+.badge--orange-soft,
+.badge--red-soft {
+  background-color: var(--color-brand-orange-soft);
+  color: var(--color-brand-orange);
+  border: 1px solid var(--color-brand-orange-border);
+}
+
+.badge--gold-soft,
+.badge--amber-soft {
+  background-color: var(--color-brand-gold-soft);
+  color: #8a6800;
+  border: 1px solid var(--color-brand-gold-border);
+}
+
+.badge--red-dark {
+  background-color: rgba(240, 87, 0, 0.2);
+  color: #ffd6be;
+  border: 1px solid rgba(240, 87, 0, 0.45);
+}
+
+.badge--amber-dark {
+  background-color: rgba(212, 175, 55, 0.2);
+  color: #fef08a;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+/* Tablas técnicas responsive */
+.tech-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-default);
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.tech-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-xs);
+  text-align: left;
+
+  @media (min-width: 768px) {
+    font-size: var(--text-sm);
+  }
+
+  thead th {
+    background: var(--gradient-brand);
+    color: var(--color-white);
+    font-weight: 700;
+    padding: 0.85rem 1rem;
+    white-space: nowrap;
+  }
+
+  tbody td {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid var(--color-slate-100);
+    color: var(--text-body);
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: var(--surface-subtle);
+  }
+}
+
+/* Formularios */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.form-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.78rem 0.9rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-default);
+  background-color: var(--surface-subtle);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+
+  &::placeholder {
+    color: var(--text-light);
+  }
+
+  &:focus {
+    outline: none;
+    background-color: var(--color-white);
+    border-color: var(--color-brand-green);
+    box-shadow: 0 0 0 3px rgba(0, 153, 102, 0.14);
+  }
+}
+
+.form-control--white {
+  background-color: var(--color-white);
+}
+
+/* Barra de título con degradado de marca */
+.section-bar {
+  background: var(--gradient-brand);
+  color: var(--color-white);
+  padding-block: var(--space-5);
+  text-align: center;
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+
+    @media (min-width: 640px) {
+      font-size: var(--text-2xl);
+    }
+  }
+}
+
+/* Tarjetas fotográficas de producto reutilizables (Elementor-ready) */
+.photo-products-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.photo-card {
+  border-radius: var(--radius-2xl);
+  background-color: var(--color-white);
+  border: 1px solid var(--border-default);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.photo-card__media {
+  height: 14rem;
+  padding: var(--space-5);
+  background: radial-gradient(circle at center, #ffffff 0%, #f5f8f6 100%);
+  border-bottom: 1px solid var(--border-default);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+  }
+}
+
+.photo-card__body {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  h3 {
+    margin-top: var(--space-3);
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: 800;
+    color: var(--text-primary);
+  }
+}
+
+.photo-card__sub {
+  margin-top: 4px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-brand-orange);
+}
+
+.photo-card__desc {
+  margin-top: var(--space-3);
+  font-size: var(--text-xs);
+  line-height: 1.65;
+  color: var(--text-body);
+}
+
+/* Textura técnica sutil para bandas oscuras (reproducible en CSS de Elementor) */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Accesibilidad: foco visible y movimiento reducido */
+:focus-visible {
+  outline: 2.5px solid var(--color-brand-green);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

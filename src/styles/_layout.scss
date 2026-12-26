@@ -1,0 +1,106 @@
+/* ==========================================================================
+   LAYOUT, RETÍCULA GLOBAL Y CONTENEDORES RESPONSIVE
+   Mapeo directo a Contenedores de WordPress / Elementor
+   ========================================================================== */
+
+.site-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3.5vw, 2.5rem);
+  box-sizing: border-box;
+}
+
+.site-container > * {
+  min-width: 0;
+}
+
+.site-container-mid {
+  width: 100%;
+  max-width: var(--container-mid);
+  margin-inline: auto;
+  padding-inline: clamp(1.125rem, 3.5vw, 2.5rem);
+}
+
+.site-container-narrow {
+  width: 100%;
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+  padding-inline: clamp(1.125rem, 3.5vw, 2.5rem);
+}
+
+/* Prevención global de desbordamiento horizontal y saltos naturales en titulares */
+html,
+body {
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.section {
+  padding-block: clamp(3rem, 5vw, 4.75rem);
+}
+
+.section--compact {
+  padding-block: clamp(2.25rem, 3.5vw, 3.25rem);
+}
+
+.section--spacious {
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.section--white {
+  background-color: var(--color-white);
+}
+
+.section--subtle {
+  background-color: var(--surface-subtle);
+}
+
+.section--warm {
+  background-color: var(--surface-warm);
+}
+
+/* Transición de entrada discreta y animaciones clave (respetando prefers-reduced-motion) */
+.page-enter {
+  animation: pageIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes kenBurnsSubtle {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes slideFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

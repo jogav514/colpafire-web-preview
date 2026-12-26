@@ -1,0 +1,158 @@
+/* ==========================================================================
+   SISTEMA DE DISEÑO — TOKENS GLOBALES COLPA (MANUAL DE MARCA OFICIAL)
+   Compatible con Global Colors & Global Fonts de WordPress / Elementor
+   ========================================================================== */
+
+:root {
+  /* Paleta oficial del Manual de Marca COLPA */
+  --color-brand-green: #009966;
+  --color-brand-green-dark: #007a52;
+  --color-brand-green-darker: #005c3d;
+  --color-brand-green-soft: #ecfdf5;
+  --color-brand-green-border: #a7f3d0;
+
+  --color-brand-orange: #f05700;
+  --color-brand-orange-dark: #c94600;
+  --color-brand-orange-soft: #fff4ed;
+  --color-brand-orange-border: #fed7aa;
+
+  --color-brand-gold: #d4af37;
+  --color-brand-gold-dark: #bf9300;
+  --color-brand-gold-soft: #fefce8;
+  --color-brand-gold-border: #fde68a;
+
+  --color-brand-black: #000000;
+
+  /* Alias semánticos principales (migración directa a Elementor Global Colors) */
+  --color-primary: var(--color-brand-green);
+  --color-primary-dark: var(--color-brand-green-dark);
+  --color-secondary: var(--color-brand-gold);
+  --color-accent: var(--color-brand-orange);
+
+  /* Alias de compatibilidad hacia atrás (redirigidos a la paleta oficial) */
+  --color-brand-red: var(--color-brand-orange);
+  --color-brand-red-dark: var(--color-brand-orange-dark);
+  --color-brand-red-soft: var(--color-brand-orange-soft);
+  --color-brand-red-border: var(--color-brand-orange-border);
+  --color-brand-amber: var(--color-brand-gold);
+  --color-brand-amber-dark: var(--color-brand-gold-dark);
+  --color-brand-amber-soft: var(--color-brand-gold-soft);
+
+  /* Degradados corporativos oficiales */
+  --gradient-brand: linear-gradient(110deg, #009966 0%, #4da852 48%, #d4af37 100%);
+  --gradient-brand-deep: linear-gradient(120deg, #007a52 0%, #009966 45%, #bf9300 100%);
+  --gradient-brand-soft: linear-gradient(120deg, rgba(0, 153, 102, 0.1) 0%, rgba(212, 175, 55, 0.14) 100%);
+  --gradient-hero-bg: linear-gradient(115deg, #f3faf6 0%, #fbfcf7 52%, #fdf8e7 100%);
+  --gradient-gold-cta: linear-gradient(135deg, #d4af37 0%, #bf9300 100%);
+
+  /* Colores semánticos y de estado */
+  --color-success: #009966;
+  --color-success-dark: #007a52;
+  --color-success-soft: #ecfdf5;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #1fb857;
+  --color-info: #0284c7;
+  --color-info-soft: #f0f9ff;
+  --color-purple: #7c3aed;
+  --color-purple-soft: #f5f3ff;
+  --color-pink: #db2777;
+
+  /* Neutros (Manual de marca #141414 / #444444 / #737373 + escala limpia) */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-slate-50: #f8faf9;
+  --color-slate-100: #f1f5f3;
+  --color-slate-200: #e2e8e5;
+  --color-slate-300: #cbd5d0;
+  --color-slate-400: #8c9691;
+  --color-slate-500: #737373;
+  --color-slate-600: #525252;
+  --color-slate-700: #444444;
+  --color-slate-800: #262626;
+  --color-slate-900: #141414;
+  --color-slate-950: #0a0a0a;
+
+  /* Superficies y texto */
+  --surface-page: #ffffff;
+  --surface-card: #ffffff;
+  --surface-subtle: #f5f8f6;
+  --surface-warm: #faf7ee;
+  --surface-forest: #08241b;
+  --surface-forest-soft: #0f382a;
+  --surface-dark: #111614;
+  --surface-darker: #0a0d0c;
+  --border-default: #dfe7e3;
+  --border-dark: rgba(255, 255, 255, 0.14);
+  --text-primary: #141414;
+  --text-body: #444444;
+  --text-muted: #737373;
+  --text-light: #8c9691;
+  --text-inverse: #ffffff;
+
+  /* Tipografía oficial (Manual: Altone Trial títulos, Poppins cuerpo) */
+  --font-display: 'Altone', 'Altone Trial', 'Plus Jakarta Sans', 'Poppins', sans-serif;
+  --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Escala tipográfica */
+  --text-2xs: 0.625rem;   /* 10px */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.35rem;    /* 37.6px */
+  --text-5xl: 3.125rem;   /* 50px */
+
+  /* Espaciados */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-14: 3.5rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Radios */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.375rem;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 3px 0 rgba(20, 20, 20, 0.05);
+  --shadow-md: 0 6px 14px -3px rgba(20, 20, 20, 0.07), 0 2px 6px -2px rgba(20, 20, 20, 0.04);
+  --shadow-lg: 0 14px 28px -6px rgba(20, 20, 20, 0.09), 0 4px 10px -4px rgba(20, 20, 20, 0.05);
+  --shadow-xl: 0 22px 40px -10px rgba(20, 20, 20, 0.12);
+  --shadow-elevate: 0 18px 34px -10px rgba(0, 153, 102, 0.14);
+  --shadow-brand: 0 10px 22px -6px rgba(0, 153, 102, 0.34);
+  --shadow-gold: 0 10px 22px -6px rgba(212, 175, 55, 0.4);
+  --shadow-orange: 0 10px 22px -6px rgba(240, 87, 0, 0.32);
+
+  /* Contenedores */
+  --container-max: 1280px;
+  --container-mid: 1140px;
+  --container-narrow: 940px;
+
+  /* Transiciones */
+  --transition-fast: 0.18s ease;
+  --transition-base: 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Z-index */
+  --z-base: 10;
+  --z-controls: 20;
+  --z-header: 50;
+  --z-floating: 60;
+  --z-toast: 70;
+}
