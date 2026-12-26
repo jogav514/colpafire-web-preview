@@ -25,8 +25,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
     `
       .wa-float {
         position: fixed;
-        right: var(--space-4);
-        bottom: var(--space-4);
+        right: 0.75rem;
+        bottom: 0.75rem;
         z-index: var(--z-floating);
 
         @media (min-width: 640px) {
@@ -38,15 +38,24 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       .wa-float__btn {
         display: inline-flex;
         align-items: center;
+        justify-content: center;
         gap: 0.625rem;
         background-color: var(--color-whatsapp);
         color: var(--color-white);
         font-size: var(--text-sm);
         font-weight: 600;
-        padding: 0.75rem 1.125rem;
+        width: 2.85rem;
+        height: 2.85rem;
+        padding: 0;
         border-radius: var(--radius-full);
         box-shadow: var(--shadow-lg);
         transition: transform var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+
+        @media (min-width: 640px) {
+          width: auto;
+          height: auto;
+          padding: 0.75rem 1.125rem;
+        }
 
         &:hover {
           background-color: var(--color-whatsapp-dark);

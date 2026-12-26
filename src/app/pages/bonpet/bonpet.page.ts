@@ -12,7 +12,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <!-- Banner arquitectónico europeo alineado estrictamente a .site-container -->
-    <section class="bonpet-hero hero-responsive" style="--hero-mobile-pos: 76% 32%">
+    <section class="bonpet-hero hero-responsive" style="--hero-mobile-pos: 76% 32%; --hero-fade-bg: #111614">
       <img
         src="assets/images/editorial/hero-bonpet-localized.jpg"
         alt="Cocina industrial moderna protegida con dispositivo autónomo de extinción localizada"

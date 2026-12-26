@@ -409,37 +409,51 @@
   color: var(--text-body);
 }
 
-/* Patrón responsive móvil (<= 767px) para banners superiores con fotografía */
+/* Patrón responsive móvil (<= 767px) para banners superiores con fotografía integrada y fundido vertical suave */
 @media (max-width: 767px) {
   .hero-responsive {
-    display: flex;
-    flex-direction: column;
+    display: block;
     padding-top: 0 !important;
-    padding-bottom: 2.5rem !important;
+    padding-bottom: 2.75rem !important;
   }
 
   .hero-responsive__bg {
-    position: relative !important;
-    inset: auto !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: auto !important;
     width: 100% !important;
-    height: auto !important;
-    aspect-ratio: 16 / 10;
+    height: 22rem !important;
     object-fit: cover;
-    object-position: var(--hero-mobile-pos, center center) !important;
+    object-position: var(--hero-mobile-pos, center 25%) !important;
     display: block;
-    flex-shrink: 0;
   }
 
   .hero-responsive__overlay {
-    display: none !important;
+    display: block !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: auto !important;
+    height: 22.5rem !important;
+    background: linear-gradient(
+      180deg,
+      rgba(8, 36, 27, 0.08) 0%,
+      rgba(8, 36, 27, 0.16) 44%,
+      rgba(8, 36, 27, 0.74) 76%,
+      var(--hero-fade-bg, #08241b) 96%,
+      var(--hero-fade-bg, #08241b) 100%
+    ) !important;
   }
 
   .hero-responsive__body {
-    padding-top: 1.5rem;
+    padding-top: 12.25rem;
   }
 
   .hero-responsive__title {
-    font-size: 1.75rem !important;
+    font-size: 1.72rem !important;
     line-height: 1.18 !important;
   }
 
@@ -460,6 +474,7 @@
     padding: 1rem !important;
     gap: 0.75rem !important;
     margin-top: 0.5rem;
+    margin-bottom: 1rem;
 
     img {
       max-height: 9.5rem !important;

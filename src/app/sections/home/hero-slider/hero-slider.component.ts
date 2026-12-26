@@ -452,27 +452,41 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
         color: var(--color-brand-gold);
       }
 
-      /* Responsive móvil (<= 767px): imagen limpia arriba 16:10 + bloque oscuro debajo sin solapamientos */
+      /* Responsive móvil (<= 767px): foto integrada arriba con fundido vertical continuo hacia verde oscuro */
       @media (max-width: 767px) {
         .hero-carousel__stage {
-          position: relative;
-          inset: auto;
-          width: 100%;
-          aspect-ratio: 16 / 10;
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: auto;
+          height: 22rem;
           overflow: hidden;
         }
 
         .hero-carousel__bg-img {
-          object-position: var(--slide-mobile-pos, center center);
+          object-position: var(--slide-mobile-pos, center 25%);
         }
 
         .hero-carousel__overlay {
-          display: none;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: auto;
+          height: 22.5rem;
+          background: linear-gradient(
+            180deg,
+            rgba(8, 36, 27, 0.08) 0%,
+            rgba(8, 36, 27, 0.16) 44%,
+            rgba(8, 36, 27, 0.74) 76%,
+            #08241b 96%,
+            #08241b 100%
+          );
         }
 
         .hero-carousel__grid {
           min-height: auto;
-          padding-block: 1.5rem 2rem;
+          padding-block: 12.5rem 2.25rem;
           gap: 1.25rem;
         }
 
@@ -501,8 +515,13 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
         }
 
         .hero-controls {
-          width: 100%;
+          width: calc(100% - 3.5rem);
           justify-content: space-between;
+          padding-right: 0.5rem;
+        }
+
+        .hero-trust-bar__grid {
+          padding-bottom: 1.5rem;
         }
       }
     `,
