@@ -30,13 +30,15 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
           <div class="address-band__icon">
             <app-icon name="message" [size]="20" />
           </div>
-          <h4>Contacta con nosotros</h4>
+          <h4>Contáctenos</h4>
           <p>
             <a [href]="'tel:' + config.contact.phoneDisplay.replaceAll(' ', '')" class="address-band__tel">
               Cel: {{ config.contact.phoneDisplay }}
             </a>
             <span class="address-band__sep" aria-hidden="true"> • </span>
-            <span>{{ config.contact.emailInfo }}</span>
+            <a [href]="'mailto:' + config.contact.emailPrimary" class="address-band__mail">
+              {{ config.contact.emailPrimary }}
+            </a>
           </p>
         </div>
       </div>
@@ -91,7 +93,8 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
         justify-content: center;
       }
 
-      .address-band__tel {
+      .address-band__tel,
+      .address-band__mail {
         color: var(--color-brand-gold);
         font-weight: 700;
 

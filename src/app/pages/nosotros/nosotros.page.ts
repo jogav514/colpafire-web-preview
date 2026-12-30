@@ -38,7 +38,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
           <h2 class="section-heading">Soluciones estructuradas desde el riesgo real</h2>
           <p class="about-text">{{ data.concept }}</p>
           <p class="about-text">{{ data.commercialApproach }}</p>
-          <blockquote class="about-quote">“{{ data.quote }}”</blockquote>
+          <p class="about-quote">{{ data.quote }}</p>
         </div>
 
         <div class="about-diff card-brand-outline">
@@ -73,11 +73,11 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       </div>
     </section>
 
-    <!-- Valores y Personalidad -->
+    <!-- Valores corporativos -->
     <section class="values-section">
       <div class="site-container">
         <div class="section-intro">
-          <span class="section-eyebrow">Cultura y personalidad</span>
+          <span class="section-eyebrow">Valores corporativos</span>
           <h2 class="section-heading">Valores que respaldan cada recomendación técnica</h2>
         </div>
 
@@ -89,16 +89,6 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
               </div>
               <h3 class="value-card__title">{{ val.title }}</h3>
               <p class="value-card__desc">{{ val.description }}</p>
-            </article>
-          }
-        </div>
-
-        <div class="personality-strip">
-          @for (item of data.personality; track item.title; let idx = $index) {
-            <article class="personality-item">
-              <span class="personality-item__num">0{{ idx + 1 }}</span>
-              <h3 class="personality-item__title">{{ item.title }}</h3>
-              <p class="personality-item__desc">{{ item.description }}</p>
             </article>
           }
         </div>
@@ -165,7 +155,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         width: 100%;
         height: 100%;
         object-fit: cover;
-        object-position: center 26%;
+        object-position: 82% 20%;
       }
 
       .about-hero__overlay {
@@ -173,9 +163,9 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         inset: 0;
         background: linear-gradient(
           96deg,
-          rgba(7, 36, 26, 0.88) 0%,
-          rgba(7, 36, 26, 0.64) 48%,
-          rgba(7, 36, 26, 0.18) 100%
+          rgba(7, 36, 26, 0.94) 0%,
+          rgba(7, 36, 26, 0.82) 48%,
+          rgba(7, 36, 26, 0.24) 100%
         );
       }
 
@@ -341,8 +331,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         color: rgba(255, 255, 255, 0.88);
       }
 
-      .values-grid,
-      .personality-strip {
+      .values-grid {
         display: grid;
         grid-template-columns: 1fr;
         gap: var(--space-5);
@@ -367,7 +356,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         width: 2.9rem;
         height: 2.9rem;
         border-radius: var(--radius-full);
-        background: var(--gradient-brand);
+        background-color: var(--color-brand-green-darker);
         color: var(--color-white);
         display: flex;
         align-items: center;
@@ -375,8 +364,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         margin-bottom: var(--space-4);
       }
 
-      .value-card__title,
-      .personality-item__title {
+      .value-card__title {
         font-family: var(--font-display);
         font-size: var(--text-lg);
         font-weight: 700;
@@ -384,31 +372,10 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         margin-bottom: var(--space-2);
       }
 
-      .value-card__desc,
-      .personality-item__desc {
+      .value-card__desc {
         font-size: var(--text-xs);
         line-height: 1.65;
         color: var(--text-body);
-      }
-
-      .personality-strip {
-        margin-top: var(--space-10);
-        padding-top: var(--space-10);
-        border-top: 1px solid var(--border-default);
-      }
-
-      .personality-item {
-        padding: var(--space-5);
-        border-radius: var(--radius-xl);
-        background-color: var(--surface-warm);
-        border-top: 3px solid var(--color-brand-orange);
-      }
-
-      .personality-item__num {
-        font-family: var(--font-display);
-        font-size: var(--text-xs);
-        font-weight: 800;
-        color: var(--color-brand-orange);
       }
 
       .brands-section {

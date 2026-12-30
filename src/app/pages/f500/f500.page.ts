@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { SITE_CONFIG } from '../../core/config/site.config';
 import { F500_DATA } from '../../data/f500.data';
+import { NexoAxisSectionComponent } from '../../sections/f500/nexo-axis-section/nexo-axis-section.component';
 import { ApplicationsGridComponent } from '../../shared/components/applications-grid/applications-grid.component';
 import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banner.component';
 import { AppIconComponent } from '../../shared/components/icon/icon.component';
@@ -9,7 +10,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
 @Component({
   selector: 'app-f500-page',
   standalone: true,
-  imports: [RouterLink, ApplicationsGridComponent, CtaBannerComponent, AppIconComponent],
+  imports: [RouterLink, NexoAxisSectionComponent, ApplicationsGridComponent, CtaBannerComponent, AppIconComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <!-- Banner luminoso científico-industrial F-500 EA -->
@@ -154,7 +155,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
     <section class="f500-section">
       <div class="site-container">
         <div class="section-intro">
-          <span class="section-eyebrow">Portafolio con fotografía oficial</span>
+          <span class="section-eyebrow">Portafolio F-500 EA</span>
           <h2 class="section-heading">Concentrados, extintores portátiles y dosificación precisa</h2>
         </div>
 
@@ -180,9 +181,9 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             <div class="photo-card__body">
               <span class="badge badge--green-soft">Equipos portátiles</span>
               <h3>Extintores portátiles F-500 EA</h3>
-              <p class="photo-card__sub">0,8 gal (~1,5 L) · 1,5 gal (~4 L) · 2,5 gal (~6 L) · 3,5 gal (~9 L)</p>
+              <p class="photo-card__sub">0,8 gal · 1,5 gal · 2,5 gal · 3,5 gal</p>
               <p class="photo-card__desc">
-                Cilindros de acero inoxidable listos para respuesta inmediata en fuegos A, B, C, D, K, baterías de ion litio y paneles solares.
+                Cilindros de acero inoxidable listos para respuesta inmediata en fuegos A, B, C, D, K, baterías de ion litio y paneles solares. Uso en equipos eléctricos hasta 1.000 V, a mínimo 1 m de las partes energizadas. Inspección mensual, mantenimiento anual y recarga después de cada uso.
               </p>
             </div>
           </article>
@@ -196,7 +197,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
               <h3>TKO Nozzle</h3>
               <p class="photo-card__sub">Reservorio 2 L · 75 lpm / 20 gpm · 7 bar · 1½" NH-NST</p>
               <p class="photo-card__desc">
-                Boquilla de precisión con alcance de chorro 8 m / niebla 4 m y dial de dosificación ajustable a 0,5 %, 1 % o 3 %.
+                Boquilla de precisión con alcance de chorro 8 m / niebla 4 m y dial de dosificación ajustable a 0 %, 1 % o 3 %.
               </p>
             </div>
           </article>
@@ -214,21 +215,21 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
               <div class="special-card__icon"><app-icon name="shield" [size]="20" /></div>
               <div>
                 <span class="special-card__cat">Alta capacidad móvil</span>
-                <h4>Equipo sobre ruedas (10 gal / 40 L aprox.)</h4>
+                <h4>Equipo sobre ruedas (10 gal)</h4>
               </div>
             </div>
-            <p>Diseñado para áreas industriales de mayor carga combustible, permitiendo desplazamiento ágil por un solo operador.</p>
+            <p>Unidad móvil de mayor capacidad para respuesta industrial a fuegos incipientes, con más autonomía de agente.</p>
           </article>
 
           <article class="special-card">
             <div class="special-card__head">
               <div class="special-card__icon"><app-icon name="wrench" [size]="20" /></div>
               <div>
-                <span class="special-card__cat">Intervención fija y móvil</span>
-                <h4>Gabinete en línea y remolques a medida</h4>
+                <span class="special-card__cat">Intervención fija</span>
+                <h4>Gabinete en línea</h4>
               </div>
             </div>
-            <p>Gabinete en acero al carbono rojo con 2 jerricanes F-500 EA, eductor en línea 1½", manguera doble chaqueta de 30 m y boquilla en bronce; además de configuraciones móviles diseñadas caso a caso.</p>
+            <p>Gabinete en acero al carbono rojo con 2 jerricanes F-500 EA, eductor en línea 1½", manguera doble chaqueta de 30 m y boquilla en bronce.</p>
           </article>
 
           <article class="special-card special-card--wide">
@@ -241,10 +242,11 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             </div>
             <div class="piercing-steps">
               <div><strong>01. Localizar</strong><span>Ubicar focos profundos con cámara termográfica.</span></div>
-              <div><strong>02. Preparar</strong><span>Alistar línea de washdown y mezcla F-500 EA.</span></div>
+              <div><strong>02. Preparar</strong><span>Humedecer el perímetro con solución de F-500 EA para controlar el polvo.</span></div>
               <div><strong>03. Inyectar</strong><span>Penetrar e inyectar el encapsulador en el foco.</span></div>
               <div><strong>04. Monitorear</strong><span>Verificar enfriamiento y evitar reignición.</span></div>
             </div>
+            <p class="piercing-note">Requiere análisis de atmósferas peligrosas y control de fuentes de ignición.</p>
           </article>
         </div>
 
@@ -267,11 +269,14 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       </div>
     </section>
 
+    <!-- Soluciones móviles NEXO y AXIS (Ficha técnica 2026) -->
+    <app-nexo-axis-section />
+
     <!-- Tabla comparativa verificada -->
     <section class="f500-warm">
       <div class="site-container">
         <div class="section-intro">
-          <span class="section-eyebrow">Evidencia comparativa del catálogo</span>
+          <span class="section-eyebrow">Comparación con agua y espumas</span>
           <h2 class="section-heading">F-500 EA frente a agua y espumas convencionales</h2>
         </div>
 
@@ -300,7 +305,9 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       </div>
     </section>
 
-    <app-applications-grid variant="light" title="Sectores de aplicación F-500 EA" />
+    <div id="aplicaciones-industriales">
+      <app-applications-grid variant="light" defaultFilter="F-500 EA" title="Sectores de aplicación F-500 EA" />
+    </div>
     <app-cta-banner
       title="¿Necesita especificar F-500 EA para su planta, brigada o proyecto?"
       buttonLabel="Solicitar asesoría F-500 EA"
@@ -399,20 +406,20 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       }
 
       .f500-hero__showcase {
-        padding: var(--space-6);
+        padding: var(--space-4);
         border-radius: var(--radius-2xl);
-        background-color: rgba(255, 255, 255, 0.96);
+        background: radial-gradient(circle at center, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0) 72%);
         display: flex;
         align-items: center;
         justify-content: center;
         gap: var(--space-4);
-        box-shadow: var(--shadow-xl);
       }
 
       .f500-hero__product {
-        max-height: 15rem;
+        max-height: 15.5rem;
         max-width: 46%;
         object-fit: contain;
+        filter: drop-shadow(0 16px 24px rgba(0, 0, 0, 0.42)) drop-shadow(0 0 12px rgba(255, 255, 255, 0.24));
       }
 
       .f500-section {
@@ -641,149 +648,6 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         font-size: var(--text-2xl);
         font-weight: 800;
         color: var(--text-primary);
-      }
-
-      .special-grid {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: var(--space-5);
-
-        @media (min-width: 1024px) {
-          grid-template-columns: repeat(2, 1fr);
-        }
-      }
-
-      .special-card {
-        padding: var(--space-6);
-        border-radius: var(--radius-xl);
-        background-color: var(--surface-subtle);
-        border: 1px solid var(--border-default);
-
-        p {
-          margin-top: var(--space-3);
-          font-size: var(--text-sm);
-          line-height: 1.65;
-          color: var(--text-body);
-        }
-      }
-
-      .special-card--wide {
-        @media (min-width: 1024px) {
-          grid-column: 1 / -1;
-        }
-      }
-
-      .special-card__head {
-        display: flex;
-        align-items: center;
-        gap: var(--space-3);
-
-        h4 {
-          font-family: var(--font-display);
-          font-size: var(--text-lg);
-          font-weight: 800;
-          color: var(--text-primary);
-        }
-      }
-
-      .special-card__icon {
-        width: 2.6rem;
-        height: 2.6rem;
-        border-radius: var(--radius-lg);
-        background: var(--gradient-brand-soft);
-        color: var(--color-brand-green-dark);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-      }
-
-      .special-card__cat {
-        display: block;
-        font-size: 11px;
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: 0.06em;
-        color: var(--color-brand-orange);
-      }
-
-      .piercing-steps {
-        margin-top: var(--space-5);
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: var(--space-3);
-
-        @media (min-width: 640px) {
-          grid-template-columns: repeat(2, 1fr);
-        }
-
-        @media (min-width: 1024px) {
-          grid-template-columns: repeat(4, 1fr);
-        }
-
-        div {
-          padding: var(--space-4);
-          border-radius: var(--radius-lg);
-          background-color: var(--color-white);
-          border: 1px solid var(--border-default);
-        }
-
-        strong {
-          display: block;
-          font-size: var(--text-xs);
-          color: var(--color-brand-green-dark);
-        }
-
-        span {
-          display: block;
-          margin-top: 4px;
-          font-size: var(--text-xs);
-          color: var(--text-body);
-          line-height: 1.5;
-        }
-      }
-
-      .forest-banner {
-        margin-top: var(--space-8);
-        border-radius: var(--radius-2xl);
-        overflow: hidden;
-        border: 1px solid var(--border-default);
-        background-color: var(--surface-subtle);
-        display: grid;
-        grid-template-columns: 1fr;
-
-        @media (min-width: 768px) {
-          grid-template-columns: 0.9fr 1.1fr;
-        }
-
-        img {
-          width: 100%;
-          height: 100%;
-          min-height: 15rem;
-          object-fit: cover;
-        }
-      }
-
-      .forest-banner__content {
-        padding: var(--space-7);
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: center;
-        gap: var(--space-3);
-
-        h3 {
-          font-family: var(--font-display);
-          font-size: var(--text-2xl);
-          font-weight: 800;
-          color: var(--text-primary);
-        }
-
-        p {
-          font-size: var(--text-sm);
-          line-height: 1.65;
-          color: var(--text-body);
-        }
       }
 
       .cell-highlight {

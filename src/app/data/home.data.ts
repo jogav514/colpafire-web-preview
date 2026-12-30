@@ -82,10 +82,10 @@ export const HOME_HERO_SLIDES: HomeHeroSlide[] = [
     titleHighlight: 'tecnología encapsuladora',
     titleSuffix: ' 100 % libre de flúor',
     description:
-      'Agente encapsulador certificado bajo NFPA 18A. Control rápido de incendios multiclase, baterías de ion litio, derrames de hidrocarburos, olores ofensivos y descontaminación industrial.',
+      'Agente encapsulador que cumple NFPA 18A. Control rápido de incendios multiclase, baterías de ion litio, derrames de hidrocarburos, olores ofensivos y descontaminación industrial.',
     primaryCta: { label: 'Conocer F-500 EA', route: '/f-500-ea' },
     secondaryCta: { label: 'Ver dosificaciones', route: '/f-500-ea' },
-    highlights: ['Enfriamiento 649 °C a 53 °C', '≈ 97 % menos humo y hollín', 'Biodegradable y no corrosivo'],
+    highlights: ['Enfriamiento 649 °C a 53 °C', 'Hasta 97 % menos humo y hollín', 'Biodegradable y no corrosivo'],
     imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
     imageAlt: 'Boquilla TKO Nozzle para aplicación dosificada de F-500 EA',
   },
@@ -99,7 +99,7 @@ export const HOME_HERO_SLIDES: HomeHeroSlide[] = [
       'Solución europea base acuosa sin halones para respuesta inicial inmediata en tableros eléctricos (hasta 1.000 V), cuartos técnicos, cocinas, vehículos y espacios cerrados.',
     primaryCta: { label: 'Conocer Bonpet', route: '/bonpet' },
     secondaryCta: { label: 'Cotizar protección', route: '/contacto' },
-    highlights: ['Activación térmica automática 85 °C', 'Sin mantenimiento en ampollas', 'Clases A, B, C, D y K'],
+    highlights: ['Activación térmica automática 85 °C ± 5 °C', 'Sin mantenimiento en ampollas', 'Clases A, B, C, D y K'],
     imageUrl: 'assets/images/products/bonpet-granada.jpg',
     imageAlt: 'Granada Bonpet 500 ml para respuesta manual inmediata',
   },
@@ -148,7 +148,7 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
   {
     code: '02',
     title: 'Soluciones ambientales',
-    brandsTag: 'F-500 EA Eco-Friendly',
+    brandsTag: 'F-500 EA · Amigable con el ambiente',
     icon: 'leaf',
     description:
       'Intervención limpia y biodegradable para mitigación de impactos ambientales sin generar contaminación secundaria por flúor.',
@@ -159,12 +159,12 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
     ],
     route: '/f-500-ea',
     imageUrl: 'assets/images/products/ambiental-forestal.jpg',
-    imageAlt: 'Soluciones ambientales y control forestal con F-500 EA',
+    imageAlt: 'Aplicación ambiental limpia con F-500 EA para control de derrames y remediación',
   },
   {
     code: '03',
     title: 'Soluciones industriales',
-    brandsTag: 'F-500 EA Eco-Friendly',
+    brandsTag: 'F-500 EA · Amigable con el ambiente',
     icon: 'factory',
     description:
       'Operaciones técnicas de limpieza, inertización y descontaminación en activos industriales de alta criticidad.',
@@ -173,7 +173,7 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
       'Lavado técnico de superficies y eliminación de grasas',
       'Limpieza técnica en tanques y espacios confinados',
     ],
-    route: '/contacto',
+    route: '/f-500-ea',
     imageUrl: 'assets/images/products/bonpet-granada.jpg',
     imageAlt: 'Soluciones técnicas para seguridad industrial y espacios confinados',
   },
@@ -208,7 +208,7 @@ export const FEATURED_PRODUCTS: FeaturedProductItem[] = [
     description:
       'Solución compacta y confiable que redefine la respuesta inicial en cuartos técnicos, tableros eléctricos, cocinas, vehículos y maquinaria sin dañar los equipos circundantes.',
     specs: [
-      'Ampolla automática 600 ml (activación 85 °C, 5 años sin mantenimiento)',
+      'Ampolla automática 600 ml (activación 85 °C ± 5 °C, 5 años sin mantenimiento)',
       'Sistemas automáticos B6 (6 L) y B12 (12 L) con bulbo de 68 °C',
       'Extintores portátiles BFE 2 L / 6 L y Granada manual 500 ml',
     ],
@@ -227,19 +227,19 @@ export const TECHNICAL_METRICS: TechnicalMetricItem[] = [
     detail: 'F-500 EA biodegradable y no corrosivo; Bonpet base acuosa sin halones.',
   },
   {
-    value: '≈ 97 %',
-    label: 'Menos humo y carcinógenos',
-    detail: 'Reducción verificada frente a agua y espumas convencionales con F-500 EA.',
+    value: 'Hasta 97 %',
+    label: 'Menos humo y hollín',
+    detail: 'Resultado en pruebas del fabricante con F-500 EA.',
   },
   {
-    value: '≈ 68 %',
+    value: 'Hasta 68 %',
     label: 'Mayor visibilidad operativa',
-    detail: 'Mejora las condiciones de seguridad para brigadas y operadores en emergencia.',
+    detail: 'Resultado en pruebas de la Universidad de Clemson.',
   },
   {
-    value: '≈ 60 %',
-    label: 'Menos escorrentía de agua',
-    detail: 'Menor consumo hídrico y menor impacto ambiental tras la intervención.',
+    value: 'Menos agua',
+    label: 'Menor escorrentía',
+    detail: 'Controla el fuego con menos agua y deja menos residuos líquidos.',
   },
 ];
 

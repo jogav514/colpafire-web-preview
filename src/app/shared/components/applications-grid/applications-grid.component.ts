@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, linkedSignal } from '@angular/core';
 import { APPLICATION_SECTORS, ApplicationSector } from '../../../data/applications.data';
 import { AppIconComponent } from '../icon/icon.component';
 
@@ -188,7 +188,8 @@ type SectorFilter = 'Todos' | ApplicationSector['brands'];
       }
 
       .sectors-section--gradient {
-        background: var(--gradient-brand);
+        background-color: var(--color-brand-green-darker);
+        border-top: 3px solid var(--color-brand-gold);
         color: var(--color-white);
 
         .sectors-eyebrow {
@@ -257,8 +258,9 @@ export class ApplicationsGridComponent {
     'Cobertura integral con tecnologías F-500 EA y Bonpet adaptadas a cada entorno operativo.'
   );
   readonly variant = input<'light' | 'gradient'>('light');
+  readonly defaultFilter = input<SectorFilter>('Todos');
   protected readonly filters: SectorFilter[] = ['Todos', 'F-500 EA + Bonpet', 'F-500 EA', 'Bonpet'];
-  protected readonly activeFilter = signal<SectorFilter>('Todos');
+  protected readonly activeFilter = linkedSignal<SectorFilter>(() => this.defaultFilter());
 
   protected readonly filteredSectors = computed(() => {
     const f = this.activeFilter();

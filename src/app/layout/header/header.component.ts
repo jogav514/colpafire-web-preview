@@ -109,7 +109,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         gap: 0.25rem;
         white-space: nowrap;
 
-        @media (min-width: 1024px) {
+        @media (min-width: 1200px) {
           display: flex;
         }
       }
@@ -165,7 +165,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
           color: var(--color-brand-green-dark);
         }
 
-        @media (min-width: 1024px) {
+        @media (min-width: 1200px) {
           display: none;
         }
       }
@@ -176,7 +176,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         padding-block: var(--space-4);
         box-shadow: var(--shadow-xl);
 
-        @media (min-width: 1024px) {
+        @media (min-width: 1200px) {
           display: none;
         }
       }

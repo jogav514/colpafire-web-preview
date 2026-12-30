@@ -79,11 +79,11 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
               <h3 class="brand-panel__title">Bonpet</h3>
               <p class="brand-panel__sub">Protección Localizada Manual y Automática · Base Acuosa sin Halones</p>
               <p class="brand-panel__desc">
-                Respuesta inicial limpia y autónoma para tableros eléctricos (hasta 1.000 V), cuartos técnicos, cocinas, vehículos y maquinaria, sin falsas alarmas ni daños secundarios.
+                Respuesta inicial limpia y autónoma para tableros eléctricos (hasta 1.000 V), cuartos técnicos, cocinas, vehículos y maquinaria, con menor daño a los equipos y fácil limpieza.
               </p>
               <ul class="brand-panel__bullets">
-                <li><app-icon name="check" [size]="14" class="ico-orange" /> Ampolla automática 600 ml: activación térmica 85 °C, 5 años sin mantenimiento</li>
-                <li><app-icon name="check" [size]="14" class="ico-orange" /> Sistemas automáticos B6 (6 L) y B12 (12 L) con bulbo 68 °C</li>
+                <li><app-icon name="check" [size]="14" class="ico-orange" /> Ampolla automática 600 ml: activación térmica a 85 °C ± 5 °C, 5 años sin mantenimiento</li>
+                <li><app-icon name="check" [size]="14" class="ico-orange" /> Sistemas automáticos B6 (6 L) y B12 (12 L) con bulbo estándar 68 °C</li>
                 <li><app-icon name="check" [size]="14" class="ico-orange" /> Extintores BFE 2 L / 6 L (20 años vida útil) y Granada 500 ml</li>
               </ul>
               <a routerLink="/bonpet" class="btn btn--pill btn--orange">
@@ -159,7 +159,7 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
 
       .brand-panel__media {
         height: 15.5rem;
-        background: radial-gradient(circle at center, #ffffff 0%, #f4f8f5 100%);
+        background: linear-gradient(155deg, #eef6f1 0%, #e4efe8 100%);
         border-bottom: 1px solid var(--border-default);
         display: flex;
         align-items: center;
@@ -171,6 +171,7 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
           max-height: 100%;
           max-width: 44%;
           object-fit: contain;
+          filter: drop-shadow(0 12px 18px rgba(8, 36, 27, 0.16));
         }
       }
 

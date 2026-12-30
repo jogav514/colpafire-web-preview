@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { SITE_CONFIG } from '../../core/config/site.config';
 import { ContactFormComponent } from '../../shared/components/contact-form/contact-form.component';
 import { AppIconComponent } from '../../shared/components/icon/icon.component';
@@ -26,7 +27,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       <div class="site-container contact-grid">
         <div class="contact-side">
           <div class="contact-info card-brand-outline">
-            <span class="section-eyebrow">Canales verificados</span>
+            <span class="section-eyebrow">Contáctenos</span>
             <h2 class="contact-info__title">Contacto directo COLPA</h2>
             <p class="contact-info__desc">{{ config.contact.schedule }}</p>
 
@@ -41,9 +42,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
               <li>
                 <div class="contact-list__icon"><app-icon name="mail" [size]="18" /></div>
                 <div>
-                  <strong>Correos corporativos</strong>
+                  <strong>Correo</strong>
                   <a [href]="'mailto:' + config.contact.emailPrimary">{{ config.contact.emailPrimary }}</a>
-                  <span class="contact-list__alt">{{ config.contact.emailInfo }}</span>
                 </div>
               </li>
               <li>
@@ -82,6 +82,16 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
           <app-contact-form />
         </div>
       </div>
+
+      <div class="site-container contact-map-wrap">
+        <iframe
+          [src]="mapUrl"
+          title="Ubicación de COLPA Fire Innovation en La Estrella, Antioquia"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="contact-map"
+        ></iframe>
+      </div>
     </section>
   `,
   styles: [
@@ -90,6 +100,18 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         background-color: var(--surface-forest);
         color: var(--color-white);
         padding-block: var(--space-14);
+      }
+
+      .contact-map-wrap {
+        margin-top: var(--space-10);
+      }
+
+      .contact-map {
+        width: 100%;
+        height: 20rem;
+        border: 1px solid var(--border-default);
+        border-radius: var(--radius-2xl);
+        box-shadow: var(--shadow-sm);
       }
 
       .contact-hero__inner {
@@ -268,5 +290,9 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
   ],
 })
 export class ContactoPageComponent {
+  private readonly sanitizer = inject(DomSanitizer);
   protected readonly config = SITE_CONFIG;
+  protected readonly mapUrl: SafeResourceUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
+    this.config.contact.mapEmbedUrl
+  );
 }

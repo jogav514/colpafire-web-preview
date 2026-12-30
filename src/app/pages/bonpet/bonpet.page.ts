@@ -65,7 +65,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             <span class="step-num">01</span>
             <div>
               <strong>Detección térmica autónoma o acción manual</strong>
-              <p>Las ampollas (85 °C) y sistemas B6/B12 (68 °C) se activan solos ante el calor del fuego, sin electricidad ni baterías.</p>
+              <p>Las ampollas (85 °C ± 5 °C) y los sistemas B6/B12 (68 °C estándar) se activan solos ante el calor del fuego, sin electricidad ni baterías.</p>
             </div>
           </div>
           <div class="step-item">
@@ -78,8 +78,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
           <div class="step-item">
             <span class="step-num">03</span>
             <div>
-              <strong>Cero daños secundarios y fácil limpieza</strong>
-              <p>Apto en presencia de equipos eléctricos hasta 1.000 V bajo condiciones del fabricante, sin polvos abrasivos ni corrosión.</p>
+              <strong>Menos daño y fácil limpieza</strong>
+              <p>Apto en presencia de equipos eléctricos hasta 1.000 V bajo condiciones del fabricante, sin polvos abrasivos. Limpie los residuos después de la descarga para evitar corrosión en cobre y latón.</p>
             </div>
           </div>
         </div>
@@ -91,7 +91,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       <div class="site-container">
         <div class="section-intro">
           <span class="section-eyebrow section-eyebrow--orange">Portafolio oficial Bonpet</span>
-          <h2 class="section-heading">Especificaciones verificadas por línea de producto</h2>
+          <h2 class="section-heading">Productos Bonpet</h2>
         </div>
 
         <div class="lines-grid-3">
@@ -138,8 +138,6 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
                   <th>Modelo</th>
                   <th>Dimensiones</th>
                   <th>Peso</th>
-                  <th>Rating</th>
-                  <th>Vida útil / Garantía</th>
                 </tr>
               </thead>
               <tbody>
@@ -148,8 +146,6 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
                     <td><strong>{{ m.model }}</strong></td>
                     <td>{{ m.dimensions }}</td>
                     <td>{{ m.weight }}</td>
-                    <td><strong>{{ m.rating }}</strong></td>
-                    <td>{{ m.life }} · {{ m.warranty }}</td>
                   </tr>
                 }
               </tbody>
@@ -186,7 +182,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       </div>
     </section>
 
-    <app-applications-grid variant="light" title="Entornos ideales para protección localizada Bonpet" />
+    <app-applications-grid variant="light" defaultFilter="Bonpet" title="Entornos ideales para protección localizada Bonpet" />
     <app-cta-banner
       title="Proteja tableros, cocinas, cuartos técnicos y vehículos 24/7"
       buttonLabel="Solicitar asesoría Bonpet"
@@ -392,7 +388,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       .line-card__media {
         height: 14rem;
         padding: var(--space-5);
-        background: radial-gradient(circle at center, #ffffff 0%, #faf8f4 100%);
+        background: linear-gradient(155deg, #eef6f1 0%, #e4efe8 100%);
         border-bottom: 1px solid var(--border-default);
         display: flex;
         align-items: center;
@@ -402,6 +398,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
           max-height: 100%;
           max-width: 100%;
           object-fit: contain;
+          filter: drop-shadow(0 12px 18px rgba(8, 36, 27, 0.16));
         }
       }
 

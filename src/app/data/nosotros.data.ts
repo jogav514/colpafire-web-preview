@@ -6,11 +6,6 @@ export interface CorporateValueItem {
   description: string;
 }
 
-export interface BrandPersonalityItem {
-  title: string;
-  description: string;
-}
-
 export interface RepresentedBrandItem {
   name: string;
   manufacturer: string;
@@ -22,7 +17,7 @@ export interface RepresentedBrandItem {
 }
 
 export const NOSOTROS_DATA = {
-  eyebrow: 'Identidad Corporativa COLPA',
+  eyebrow: 'Quiénes somos',
   headline: 'Innovación, sostenibilidad y criterio técnico al servicio de la protección.',
   concept:
     'COLPA es una marca especializada en soluciones tecnológicas para la atención de emergencias, la gestión de riesgos y el desarrollo de aplicaciones técnicas en entornos industriales y ambientales. Combina capacidad técnica, seguridad operativa y responsabilidad ambiental para ofrecer alternativas más limpias y eficientes, orientadas a la protección de las personas, los activos y el entorno.',
@@ -68,28 +63,6 @@ export const NOSOTROS_DATA = {
         'Acompañamos a nuestros clientes con cercanía, responsabilidad y respaldo técnico en cada etapa del proceso.',
     },
   ] as CorporateValueItem[],
-  personality: [
-    {
-      title: 'Experta',
-      description:
-        'Comunica solidez técnica, conocimiento especializado y criterio en la atención de emergencias, la gestión de riesgos y las aplicaciones técnicas.',
-    },
-    {
-      title: 'Responsable',
-      description:
-        'Actúa con compromiso frente a la seguridad, el desempeño operativo y el cuidado del entorno, promoviendo decisiones técnicas y ambientalmente responsables.',
-    },
-    {
-      title: 'Cercana',
-      description:
-        'Se relaciona con sus clientes de forma clara, humana y profesional, generando confianza a través del acompañamiento y la asesoría técnica.',
-    },
-    {
-      title: 'Innovadora',
-      description:
-        'Impulsa soluciones tecnológicas que responden a los desafíos actuales de la industria con eficiencia, confiabilidad y visión de mejora continua.',
-    },
-  ] as BrandPersonalityItem[],
   representedBrands: [
     {
       name: 'F-500 EA',

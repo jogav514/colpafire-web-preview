@@ -14,15 +14,15 @@ export const BONPET_DATA = {
   subtitle: 'Protección localizada que redefine la respuesta inicial.',
   badges: ['Manual o Automática', 'Base Acuosa', 'Sin Halones', 'Clases A, B, C, D y K', 'Eléctricos hasta 1.000 V'],
   intro:
-    'Bonpet ofrece protección localizada de respuesta rápida con agente líquido base acuosa sin halones, diseñado para extinguir conatos de incendio en segundos sin dañar los equipos circundantes y con mínima necesidad de intervención.',
+    'Bonpet ofrece protección localizada de respuesta rápida con agente líquido base acuosa sin halones, diseñado para extinguir conatos de incendio con menor daño a los equipos circundantes y fácil limpieza posterior.',
   photoLines: [
     {
       id: 'ampolla',
       tag: 'Automática · Sin mantenimiento',
       name: 'Ampolla automática 600 ml',
-      activation: 'Activación térmica a 85 °C ± 5 °C (3 a 5 s)',
+      activation: 'Activación térmica a 85 °C ± 5 °C',
       description:
-        'Dispositivo autónomo ideal para tableros eléctricos, cuartos técnicos, campanas y espacios cerrados.',
+        'Dispositivo autónomo para tableros eléctricos, cuartos técnicos, campanas y espacios cerrados. Se instala en posición horizontal, cerca del punto de riesgo. No es efectiva en espacios sin techo o abiertos.',
       imageUrl: 'assets/images/products/bonpet-ampolla.png',
       specs: [
         { label: 'Dimensiones / Peso', value: '300 × 60 mm · 1.200 g' },
@@ -33,9 +33,9 @@ export const BONPET_DATA = {
     },
     {
       id: 'sistemas-b6-b12',
-      tag: 'Automáticos · Alta cobertura',
+      tag: 'Automáticos · 6 L y 12 L',
       name: 'Sistemas B6 (6 L) y B12 (12 L)',
-      activation: 'Bulbo termosensible rojo 68 °C (ajustable)',
+      activation: 'Activación estándar a 68 °C (bulbo rojo). La temperatura se puede modificar según las necesidades del cliente.',
       description:
         'Descarga fija localizada para salas de maquinaria, bodegas técnicas y activos de mayor volumen.',
       imageUrl: 'assets/images/products/bonpet-sistema-b12.png',
@@ -52,7 +52,7 @@ export const BONPET_DATA = {
       name: 'Granada Bonpet 500 ml',
       activation: 'Activación manual inmediata desde distancia segura',
       description:
-        'Solución ergonómica y ligera que cualquier persona puede emplear ante un conato de incendio inicial.',
+        'Elemento manual, ligero y fácil de lanzar para fuegos incipientes en espacios pequeños o de difícil acceso.',
       imageUrl: 'assets/images/products/bonpet-granada.jpg',
       specs: [
         { label: 'Dimensiones / Peso', value: '200 × 60 mm · 600 g' },
@@ -67,17 +67,11 @@ export const BONPET_DATA = {
       model: 'BFE 2 L',
       dimensions: '375 × 110 mm',
       weight: '4,0 kg',
-      rating: '8A / 55B / 25F',
-      life: '20 años con mantenimiento',
-      warranty: '2 años',
     },
     {
       model: 'BFE 6 L',
       dimensions: '580 × 150 mm',
       weight: '10,2 kg',
-      rating: '27A / 144B / 75F',
-      life: '20 años con mantenimiento',
-      warranty: '2 años',
     },
   ],
   accessoriesNote:

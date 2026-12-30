@@ -1,12 +1,13 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+import { RouterLink } from '@angular/router';
 import { SITE_CONFIG } from '../../../core/config/site.config';
 import { AppIconComponent } from '../icon/icon.component';
 
 @Component({
   selector: 'app-contact-form',
   standalone: true,
-  imports: [ReactiveFormsModule, AppIconComponent],
+  imports: [ReactiveFormsModule, RouterLink, AppIconComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="cf-wrapper">
@@ -81,15 +82,18 @@ import { AppIconComponent } from '../icon/icon.component';
 
         <div class="cf-row">
           <div class="form-field">
-            <label for="cf-solution" class="form-label">Línea de interés *</label>
-            <select id="cf-solution" formControlName="solution" class="form-control">
-              <option value="F-500 EA — Protección contra incendios">F-500 EA — Protección contra incendios</option>
-              <option value="F-500 EA — Soluciones ambientales / derrames / olores">F-500 EA — Soluciones ambientales / derrames / olores</option>
-              <option value="F-500 EA — Descontaminación y limpieza industrial">F-500 EA — Descontaminación y limpieza industrial</option>
-              <option value="Bonpet — Ampollas / Sistemas automáticos B6-B12">Bonpet — Ampollas / Sistemas automáticos B6-B12</option>
-              <option value="Bonpet — Extintores BFE / Granada manual">Bonpet — Extintores BFE / Granada manual</option>
-              <option value="Asesoría técnica integral / Capacitación">Asesoría técnica integral / Capacitación</option>
-            </select>
+            <label for="cf-city" class="form-label">Ciudad *</label>
+            <input
+              id="cf-city"
+              type="text"
+              formControlName="city"
+              class="form-control"
+              placeholder="Ej. Medellín, Bogotá, Cali"
+              [attr.aria-invalid]="isInvalid('city')"
+            />
+            @if (isInvalid('city')) {
+              <span class="cf-error">Ingrese la ciudad de su operación.</span>
+            }
           </div>
 
           <div class="form-field">
@@ -102,6 +106,18 @@ import { AppIconComponent } from '../icon/icon.component';
               placeholder="Ej. Energía, Manufactura, Tableros eléctricos"
             />
           </div>
+        </div>
+
+        <div class="form-field">
+          <label for="cf-solution" class="form-label">Línea de interés *</label>
+          <select id="cf-solution" formControlName="solution" class="form-control">
+            <option value="F-500 EA — Protección contra incendios">F-500 EA — Protección contra incendios</option>
+            <option value="F-500 EA — Soluciones ambientales / derrames / olores">F-500 EA — Soluciones ambientales / derrames / olores</option>
+            <option value="F-500 EA — Descontaminación y limpieza industrial">F-500 EA — Descontaminación y limpieza industrial</option>
+            <option value="Bonpet — Ampollas / Sistemas automáticos B6-B12">Bonpet — Ampollas / Sistemas automáticos B6-B12</option>
+            <option value="Bonpet — Extintores BFE / Granada manual">Bonpet — Extintores BFE / Granada manual</option>
+            <option value="Asesoría técnica integral / Capacitación">Asesoría técnica integral / Capacitación</option>
+          </select>
         </div>
 
         <div class="form-field">
@@ -119,14 +135,25 @@ import { AppIconComponent } from '../icon/icon.component';
           }
         </div>
 
+        <div class="form-field">
+          <label class="cf-consent">
+            <input type="checkbox" formControlName="dataConsent" [attr.aria-invalid]="isInvalid('dataConsent')" />
+            <span>
+              Autorizo el tratamiento de mis datos personales conforme a la Ley 1581 de 2012 y la
+              <a routerLink="/politica-de-datos" target="_blank" rel="noopener">Política de Tratamiento de Datos</a>
+              de COLPA Fire Innovation S.A.S. *
+            </span>
+          </label>
+          @if (isInvalid('dataConsent')) {
+            <span class="cf-error">Debe autorizar el tratamiento de datos personales para continuar.</span>
+          }
+        </div>
+
         <div class="cf-submit-row">
           <button type="submit" class="btn btn--pill btn--primary">
-            <span>Preparar solicitud de asesoría</span>
+            <span>Enviar solicitud</span>
             <app-icon name="arrow-right" [size]="15" />
           </button>
-          <span class="cf-note">
-            Entorno de previsualización: el envío automático de servidor se conectará al migrar a WordPress/Elementor.
-          </span>
         </div>
       </form>
 
@@ -249,6 +276,28 @@ import { AppIconComponent } from '../icon/icon.component';
         flex-wrap: wrap;
         gap: var(--space-3);
       }
+
+      .cf-consent {
+        display: flex;
+        align-items: flex-start;
+        gap: var(--space-2);
+        font-size: var(--text-xs);
+        line-height: 1.55;
+        color: var(--text-body);
+        cursor: pointer;
+
+        input {
+          margin-top: 0.2rem;
+          flex-shrink: 0;
+          accent-color: var(--color-brand-green-darker);
+        }
+
+        a {
+          color: var(--color-brand-green-darker);
+          font-weight: 600;
+          text-decoration: underline;
+        }
+      }
     `,
   ],
 })
@@ -262,9 +311,11 @@ export class ContactFormComponent {
     company: [''],
     email: ['', [Validators.required, Validators.email]],
     phone: ['', [Validators.required, Validators.minLength(7)]],
+    city: ['', [Validators.required, Validators.minLength(2)]],
     solution: ['F-500 EA — Protección contra incendios', Validators.required],
     sector: [''],
     message: ['', [Validators.required, Validators.minLength(10)]],
+    dataConsent: [false, [Validators.requiredTrue]],
   });
 
   protected isInvalid(controlName: keyof typeof this.form.controls): boolean {
@@ -284,6 +335,7 @@ export class ContactFormComponent {
       'Hola equipo COLPA, solicito asesoría técnica:',
       `Nombre: ${v.name}`,
       v.company ? `Empresa: ${v.company}` : '',
+      `Ciudad: ${v.city}`,
       `Correo: ${v.email}`,
       `Teléfono: ${v.phone}`,
       `Línea de interés: ${v.solution}`,

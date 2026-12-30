@@ -42,21 +42,21 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
     titleAccent: 'encapsulamiento molecular',
     titleSuffix: ' 100 % libre de flúor',
     description:
-      'Agente encapsulador certificado NFPA 18A. Control rápido en incendios multiclase, baterías de ion litio, derrames de hidrocarburos, olores ofensivos y descontaminación industrial.',
+      'Agente encapsulador que cumple NFPA 18A. Control rápido en incendios multiclase, baterías de ion litio, derrames de hidrocarburos, olores ofensivos y descontaminación industrial.',
     primaryCta: { label: 'Explorar F-500 EA', route: '/f-500-ea' },
     secondaryCta: { label: 'Solicitar cotización', route: '/contacto' },
     imageUrl: 'assets/images/editorial/hero-f500-action.jpg',
     imageAlt: 'Brigadista industrial controlando incendio de hidrocarburos con chorro encapsulador limpio',
     mobilePos: '74% 48%',
-    highlightTag: 'Desempeño verificado',
-    highlightDetail: '≈ 97 % menos humo y carcinógenos · 0 % PFAS',
+    highlightTag: 'Desempeño técnico',
+    highlightDetail: 'Hasta 97 % menos humo y hollín · 0 % PFAS',
   },
   {
     id: 'bonpet-localizada',
     eyebrow: 'Bonpet Systems d.o.o. · Eslovenia, UE',
     titlePrefix: 'Bonpet: ',
     titleAccent: 'protección localizada',
-    titleSuffix: ' autónoma 24/7 sin falsas alarmas',
+    titleSuffix: ' autónoma 24/7',
     description:
       'Solución europea base acuosa sin halones para tableros eléctricos (hasta 1.000 V), cuartos técnicos, cocinas, vehículos y maquinaria, con activación térmica automática o manual.',
     primaryCta: { label: 'Explorar Bonpet', route: '/bonpet' },
@@ -65,7 +65,7 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
     imageAlt: 'Cocina industrial en acero inoxidable con ampolla térmica de protección localizada autónoma',
     mobilePos: '76% 32%',
     highlightTag: 'Respuesta limpia',
-    highlightDetail: 'Activación térmica 85 °C · 5 años sin mantenimiento en ampollas',
+    highlightDetail: 'Activación térmica a 85 °C ± 5 °C · 5 años sin mantenimiento en ampollas',
   },
 ];
 

@@ -6,7 +6,7 @@ import { Injectable, signal } from '@angular/core';
 export class ToastService {
   readonly visible = signal(false);
   readonly message = signal(
-    '¡Mensaje enviado! Un asesor técnico se comunicará contigo pronto.'
+    '¡Mensaje enviado! Un asesor técnico se comunicará con usted pronto.'
   );
 
   private timerId: ReturnType<typeof setTimeout> | null = null;

@@ -35,12 +35,12 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     id: 'nota-libre-pfas',
     slug: 'tecnologias-libres-de-fluor-pfas-estandar-proteccion',
     category: 'Tecnología y Normativa',
-    dateLabel: 'Nota técnica · 2026',
+    dateLabel: '15 dic 2026 · Equipo técnico COLPA',
     readTime: '3 min de lectura',
     featured: true,
     title: 'Tecnologías libres de flúor (PFAS): el nuevo estándar en supresión de incendios',
     excerpt:
-      'Por qué la industria está migrando de espumas fluoradas tradicionales hacia agentes encapsuladores biodegradables certificados bajo NFPA 18A.',
+      'Por qué la industria está migrando de espumas fluoradas tradicionales hacia agentes encapsuladores biodegradables que cumplen NFPA 18A.',
     imageUrl: 'assets/images/novedades/nota-libre-pfas.jpg',
     imageAlt: 'Sistema moderno de supresión limpia libre de flúor en entorno industrial',
     keyPoints: [
@@ -60,7 +60,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     id: 'nota-tableros-electricos',
     slug: 'proteccion-localizada-tableros-electricos-cuartos-tecnicos',
     category: 'Seguridad Industrial',
-    dateLabel: 'Guía práctica · 2026',
+    dateLabel: '10 dic 2026 · Equipo técnico COLPA',
     readTime: '3 min de lectura',
     title: 'Protección localizada 24/7 en tableros eléctricos y cuartos técnicos',
     excerpt:
@@ -68,9 +68,9 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     imageUrl: 'assets/images/novedades/nota-tableros-electricos.jpg',
     imageAlt: 'Ingeniero inspeccionando tableros eléctricos en sala técnica industrial moderna',
     keyPoints: [
-      'Activación térmica autónoma a 85 °C en ampollas y 68 °C en sistemas B6/B12.',
+      'Activación térmica autónoma a 85 °C ± 5 °C en ampollas y a 68 °C estándar en sistemas B6/B12.',
       'Uso en presencia de equipos eléctricos hasta 1.000 V bajo condiciones del fabricante.',
-      'Extinción limpia base acuosa sin halones que evita daños secundarios.',
+      'Extinción limpia base acuosa sin halones que reduce daños secundarios y facilita la limpieza.',
     ],
     body: [
       'Un sobrecalentamiento o cortocircuito dentro de un tablero eléctrico o cuarto técnico puede escalar en segundos y detener líneas completas de producción o servicios esenciales, especialmente en horarios sin personal presente.',
@@ -84,7 +84,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     id: 'nota-baterias-litio',
     slug: 'retos-termicos-baterias-ion-litio-sistemas-bess',
     category: 'Movilidad Eléctrica',
-    dateLabel: 'Tendencia · 2026',
+    dateLabel: '4 dic 2026 · Equipo técnico COLPA',
     readTime: '4 min de lectura',
     title: 'Retos térmicos en baterías de ion litio y sistemas de almacenamiento BESS',
     excerpt:
@@ -108,7 +108,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     id: 'nota-gestion-ambiental',
     slug: 'control-derrames-olores-remediacion-industrial-limpia',
     category: 'Gestión Ambiental',
-    dateLabel: 'Sostenibilidad · 2026',
+    dateLabel: '28 nov 2026 · Equipo técnico COLPA',
     readTime: '3 min de lectura',
     title: 'Control de derrames, olores ofensivos y remediación limpia en industria',
     excerpt:

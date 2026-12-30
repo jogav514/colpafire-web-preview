@@ -38,7 +38,8 @@ import { AppIconComponent } from '../icon/icon.component';
   styles: [
     `
       .cta-banner {
-        background: var(--gradient-brand);
+        background-color: var(--color-brand-green-darker);
+        border-top: 3px solid var(--color-brand-gold);
         color: var(--color-white);
         padding-block: var(--space-14);
       }

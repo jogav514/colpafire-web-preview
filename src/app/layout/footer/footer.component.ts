@@ -94,8 +94,16 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
 
       <div class="site-footer__bottom">
         <div class="site-container site-footer__bottom-inner">
-          <p>{{ config.brand.copyright }}</p>
-          <p class="site-footer__schedule">{{ config.contact.schedule }}</p>
+          <p>
+            Todos los derechos reservados {{ config.brand.legalName }} © {{ currentYear }} · {{ config.brand.copyrightLocation }}
+          </p>
+          <div class="site-footer__meta">
+            <a routerLink="/politica-de-datos" class="site-footer__legal-link">
+              Política de tratamiento de datos (Ley 1581)
+            </a>
+            <span aria-hidden="true">·</span>
+            <span class="site-footer__schedule">{{ config.contact.schedule }}</span>
+          </div>
         </div>
       </div>
     </footer>
@@ -242,10 +250,27 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       .site-footer__schedule {
         font-weight: 500;
       }
+
+      .site-footer__meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-2);
+      }
+
+      .site-footer__legal-link {
+        color: var(--color-brand-green-darker);
+        font-weight: 600;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
     `,
   ],
 })
 export class FooterComponent {
   protected readonly config = SITE_CONFIG;
   protected readonly navItems = MAIN_NAV_ITEMS;
+  protected readonly currentYear = new Date().getFullYear();
 }

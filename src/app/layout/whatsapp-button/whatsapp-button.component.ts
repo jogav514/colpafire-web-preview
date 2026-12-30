@@ -1,4 +1,7 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { NavigationEnd, Router } from '@angular/router';
+import { filter, map, startWith } from 'rxjs';
 import { SITE_CONFIG } from '../../core/config/site.config';
 import { AppIconComponent } from '../../shared/components/icon/icon.component';
 
@@ -14,10 +17,13 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         target="_blank"
         rel="noopener noreferrer"
         class="wa-float__btn"
+        [class.wa-float__btn--compact]="isContactPage()"
         aria-label="Contactar por WhatsApp"
       >
         <app-icon name="whatsapp" [size]="20" />
-        <span class="wa-float__label">¿Necesitas Ayuda?</span>
+        @if (!isContactPage()) {
+          <span class="wa-float__label">¿Necesita ayuda?</span>
+        }
       </a>
     </div>
   `,
@@ -68,6 +74,12 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         }
       }
 
+      .wa-float__btn--compact {
+        width: 2.85rem;
+        height: 2.85rem;
+        padding: 0;
+      }
+
       .wa-float__label {
         display: none;
 
@@ -79,5 +91,16 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
   ],
 })
 export class WhatsappButtonComponent {
+  private readonly router = inject(Router);
+  private readonly currentUrl = toSignal(
+    this.router.events.pipe(
+      filter((e): e is NavigationEnd => e instanceof NavigationEnd),
+      map((e) => e.urlAfterRedirects),
+      startWith(this.router.url)
+    ),
+    { initialValue: this.router.url }
+  );
+
+  protected readonly isContactPage = computed(() => this.currentUrl().startsWith('/contacto'));
   protected readonly whatsappUrl = SITE_CONFIG.contact.whatsappDefaultUrl;
 }

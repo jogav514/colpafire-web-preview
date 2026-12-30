@@ -17,7 +17,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'F-500 EA',
     question: '¿F-500 EA es un concentrado de espuma?',
     answer:
-      'No. F-500 EA no es un concentrado de espuma y no hace espuma. Está compuesto por tensioactivos 100 % libres de flúor y PFAS que forman micelas esféricas para encapsular el combustible en una emulsión estable que no puede volver a encenderse, reduciendo humo y carcinógenos en ≈ 97 %.',
+      'No. F-500 EA no es un concentrado de espuma y no hace espuma. Está compuesto por tensioactivos 100 % libres de flúor y PFAS que forman micelas esféricas para encapsular el combustible en una emulsión estable que no puede volver a encenderse, reduciendo el humo hasta en 97 % y las toxinas cancerígenas hasta en 98 %.',
     relatedRoute: '/f-500-ea',
     relatedLabel: 'Ver tecnología F-500 EA',
   },
@@ -26,7 +26,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'F-500 EA',
     question: '¿Qué certificaciones internacionales respaldan a F-500 EA?',
     answer:
-      'F-500 EA ha sido desarrollado y certificado desde 1997. Cuenta con aprobación UL / ULC (Underwriters Laboratories) para clases A y B según NFPA 18A, certificación MPA Dresden en Alemania según DIN EN2 (registro SP 83/08), además de respaldos de U.S. EPA, MSHA, FAA y RINA.',
+      'F-500 EA se fabrica desde 1997. Está listado por UL para fuegos clase A y B, cumple NFPA 18A como agente encapsulador y está aprobado por MPA Dresden según DIN EN2 (SP 83/08). Figura en el listado NCP de la EPA como agente de lavado de superficies y en la circular AC 150/5210-6E de la FAA. También cuenta con los sellos MSHA y RINA.',
     relatedRoute: '/f-500-ea',
     relatedLabel: 'Consultar certificaciones',
   },
@@ -44,14 +44,14 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'F-500 EA',
     question: '¿Qué dosificación de F-500 EA se utiliza según el tipo de riesgo?',
     answer:
-      'De acuerdo con el catálogo técnico oficial: 0,5 % a 1 % para fuego Clase A, lavado técnico de superficies, descontaminación de equipos y control de olores ofensivos; y 3 % para fuegos Clases B, C, D y K, baterías de ion litio, transformadores, paneles solares, control de derrames y remediación de suelos o fuentes hídricas contaminadas por hidrocarburos.',
+      'De acuerdo con la ficha técnica vigente: 0,5 % a 1 % para fuego Clase A, lavado técnico de superficies, descontaminación de equipos y control de olores ofensivos; y 3 % para fuegos Clases B, C, D y K, baterías de ion litio y paneles solares (para fuegos en transformadores, consulte con COLPA). Para derrames de combustible se emplea la proporción de 1 parte de F-500 EA, 8 de combustible y 40 de agua.',
   },
   {
     id: 'bonpet-mantenimiento',
     category: 'Bonpet',
     question: '¿Las soluciones Bonpet requieren energía eléctrica o mantenimiento frecuente?',
     answer:
-      'No. La Ampolla automática Bonpet (600 ml) y la Granada Bonpet (500 ml) no requieren electricidad, baterías ni mantenimiento durante sus 5 años de vida útil. La ampolla se activa automáticamente por temperatura a 85 °C ± 5 °C en 3 a 5 segundos sin falsas alarmas. Los sistemas B6/B12 (5 años) y extintores BFE 2L/6L (20 años) cuentan con planes simples de inspección.',
+      'No. La Ampolla automática Bonpet (600 ml) y la Granada Bonpet (500 ml) no requieren electricidad, baterías ni mantenimiento durante sus 5 años de vida útil. La ampolla se activa automáticamente por temperatura a 85 °C ± 5 °C. Los sistemas B6/B12 (5 años) y extintores BFE 2L/6L (20 años) cuentan con planes simples de inspección.',
     relatedRoute: '/bonpet',
     relatedLabel: 'Ver portafolio Bonpet',
   },
@@ -69,7 +69,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'Aplicaciones',
     question: '¿Qué soluciones ambientales e industriales ofrece COLPA además de extinción de incendios?',
     answer:
-      'Con F-500 EA Eco-Friendly atendemos control de olores ofensivos, encapsulamiento de derrames de hidrocarburos, remediación de suelos y fuentes hídricas, descontaminación de procesos operativos y limpieza técnica en tanques y espacios confinados.',
+      'Con F-500 EA (amigable con el ambiente) atendemos control de olores ofensivos, encapsulamiento de derrames de hidrocarburos, remediación de suelos y fuentes hídricas, descontaminación de procesos operativos y limpieza técnica en tanques y espacios confinados.',
     relatedRoute: '/f-500-ea',
     relatedLabel: 'Ver soluciones F-500 EA',
   },

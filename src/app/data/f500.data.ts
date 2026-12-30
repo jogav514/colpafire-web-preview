@@ -30,8 +30,8 @@ export interface F500EquipmentCard {
 export const F500_DATA = {
   eyebrow: 'Hazard Control Technologies — Estados Unidos',
   title: 'F-500 EA',
-  subtitle: 'Tecnología encapsuladora: ciencia molecular a tu servicio.',
-  badges: ['100 % Libre de Flúor', 'Libre de PFAS', 'Biodegradable', 'No corrosivo', 'NFPA 18A'],
+  subtitle: 'Tecnología encapsuladora: ciencia molecular a su servicio.',
+  badges: ['100 % Libre de Flúor', 'Libre de PFAS', 'Biodegradable', 'No corrosivo', 'Cumple NFPA 18A'],
   intro:
     'F-500 EA es un agente encapsulador de última generación que actúa simultáneamente sobre los cuatro elementos del tetraedro del fuego, brindando control rápido, enfriamiento extremo y protección ambiental sin compuestos fluorados.',
   mechanisms: [
@@ -45,13 +45,13 @@ export const F500_DATA = {
       icon: 'zap',
       title: 'Reducción rápida de temperatura',
       description:
-        'Acelera la transferencia térmica y enfría superficies críticas de forma drástica (referencia de 649 °C a 53 °C), minimizando la generación de vapor caliente.',
+        'Acelera la transferencia térmica y enfría superficies críticas: en pruebas, una placa de acero pasó de 649 °C a 53 °C en unos 3 segundos. Minimiza la generación de vapor caliente.',
     },
     {
       icon: 'flame',
       title: 'Interrupción de radicales libres',
       description:
-        'Interrumpe la reacción química en cadena de la combustión, logrando un control rápido del fuego (≈ 3 segundos en pruebas de referencia) y menor humo.',
+        'Interrumpe la reacción química en cadena de la combustión, lo que ayuda a controlar el fuego y reduce el humo y el hollín.',
     },
     {
       icon: 'leaf',
@@ -62,11 +62,11 @@ export const F500_DATA = {
   ] as F500Mechanism[],
   certifications: [
     'cULus Classified',
-    'NFPA 18A',
-    'U.S. EPA',
+    'Cumple NFPA 18A',
+    'EPA: listado NCP, agente de lavado de superficies',
     'MSHA (U.S. Dept. of Labor)',
-    'FAA (Federal Aviation Administration)',
-    'MPA Dresden',
+    'FAA: circular AC 150/5210-6E',
+    'MPA Dresden (DIN EN2 · SP 83/08)',
     'RINA (1861)',
   ],
   dosages: [
@@ -85,20 +85,20 @@ export const F500_DATA = {
       title: 'Riesgos especiales, hidrocarburos y remediación',
       applications: [
         'Incendios Clases B, C, D y K',
-        'Baterías de ion litio, transformadores y paneles solares',
-        'Control y encapsulamiento de derrames inflamables',
+        'Baterías de ion litio y paneles solares. Para fuegos en transformadores, consulte con COLPA.',
+        'Derrames de combustible: 1 parte de F-500 EA, 8 de combustible y 40 de agua',
         'Remediación de suelos y fuentes hídricas contaminadas por hidrocarburos',
       ],
     },
   ] as F500DosageItem[],
   comparison: [
     { criterion: 'Riesgo de reignición', f500: 'Menor riesgo (encapsulamiento molecular)', water: 'Alto riesgo', foam: 'Riesgo si se rompe la manta' },
-    { criterion: 'Enfriamiento térmico', f500: 'Avanzado (649 °C a 53 °C)', water: 'Moderado con alto vapor', foam: 'Limitado' },
-    { criterion: 'Control del fuego', f500: 'Rápido (≈ 3 segundos)', water: 'Lento en combustibles complejos', foam: 'Progresivo' },
-    { criterion: 'Visibilidad en emergencia', f500: 'Hasta ≈ 68 % mayor visibilidad', water: 'Baja por humo y vapor', foam: 'Reducida' },
-    { criterion: 'Humo y hollín', f500: '≈ 97 % menos humo y hollín', water: 'Alto nivel', foam: 'Moderado a alto' },
-    { criterion: 'Exposición a carcinógenos', f500: '≈ 97 % menos carcinógenos', water: 'Sin encapsulamiento', foam: 'Presencia de subproductos' },
-    { criterion: 'Escorrentía y consumo de agua', f500: '≈ 60 % menos escorrentía', water: 'Escorrentía elevada', foam: 'Residuo químico contaminante' },
+    { criterion: 'Enfriamiento térmico', f500: 'Avanzado (649 °C a 53 °C en unos 3 segundos)', water: 'Moderado con alto vapor', foam: 'Limitado' },
+    { criterion: 'Control del fuego', f500: 'Rápido', water: 'Lento en combustibles complejos', foam: 'Progresivo' },
+    { criterion: 'Visibilidad en emergencia', f500: 'Hasta 68 % mayor visibilidad (Univ. de Clemson)', water: 'Baja por humo y vapor', foam: 'Reducida' },
+    { criterion: 'Humo y hollín', f500: 'Hasta 97 % menos humo y hollín', water: 'Alto nivel', foam: 'Moderado a alto' },
+    { criterion: 'Exposición a carcinógenos', f500: 'Hasta 98 % menos toxinas cancerígenas', water: 'Sin encapsulamiento', foam: 'Presencia de subproductos' },
+    { criterion: 'Escorrentía y consumo de agua', f500: 'Menor escorrentía', water: 'Escorrentía elevada', foam: 'Residuo químico contaminante' },
   ] as F500ComparisonRow[],
   presentations: [
     { name: 'Jerrican', capacity: '1 gal / 5 gal', detail: 'Ideal para recarga rápida, brigadas y gabinetes en línea.' },
@@ -111,17 +111,16 @@ export const F500_DATA = {
       title: 'Extintores portátiles F-500 EA',
       subtitle: 'Clases A, B, C, D, K · Baterías de ion litio · Paneles solares',
       specs: [
-        'Modelos: 0,8 gal (~1,5 L) · 1,5 gal (~4 L) · 2,5 gal (~6 L) · 3,5 gal (~9 L)',
-        'Respuesta inmediata en plantas, cuartos de baterías, talleres y vehículos',
+        'Modelos: 0,8 gal · 1,5 gal · 2,5 gal · 3,5 gal',
+        'Uso en equipos eléctricos hasta 1.000 V, a mínimo 1 m de las partes energizadas. Inspección mensual, mantenimiento anual y recarga después de cada uso.',
       ],
     },
     {
       category: 'Alta capacidad móvil',
-      title: 'Equipo sobre ruedas',
-      subtitle: 'Capacidad aprox. 10 gal / 40 L',
+      title: 'Equipo sobre ruedas (10 gal)',
+      subtitle: 'Capacidad de 10 gal',
       specs: [
-        'Diseñado para áreas industriales de mayor carga combustible',
-        'Fácil desplazamiento por un solo operador en zonas de riesgo',
+        'Unidad móvil de mayor capacidad para respuesta industrial a fuegos incipientes, con más autonomía de agente.',
       ],
     },
     {
@@ -131,7 +130,7 @@ export const F500_DATA = {
       specs: [
         'Reservorio 2 L · Caudal 75 lpm / 20 gpm · Presión 7 bar',
         'Alcance chorro 8 m / niebla 4 m · Conexión 1½" NH-NST',
-        'Dial de dosificación ajustable: 0,5 %, 1 % o 3 %',
+        'Dial de dosificación ajustable: 0 %, 1 % o 3 %',
       ],
       imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
     },
@@ -140,8 +139,8 @@ export const F500_DATA = {
       title: 'Piercing Rod System',
       subtitle: 'Inyección directa para silos, bunkers y depósitos a granel',
       specs: [
-        'Protocolo en 4 pasos: 1) Localizar con cámara termográfica, 2) Preparar washdown, 3) Inyectar F-500 EA, 4) Monitorear',
-        'Ataca focos internos sin dispersar material combustible',
+        'Protocolo en 4 pasos: 1) Localizar con cámara termográfica, 2) Preparar: humedecer el perímetro con solución de F-500 EA para controlar el polvo, 3) Inyectar F-500 EA, 4) Monitorear',
+        'Requiere análisis de atmósferas peligrosas y control de fuentes de ignición.',
       ],
     },
     {
@@ -156,12 +155,11 @@ export const F500_DATA = {
       imageUrl: 'assets/images/products/ambiental-forestal.jpg',
     },
     {
-      category: 'Intervención fija / móvil',
-      title: 'Gabinete en línea y soluciones móviles',
-      subtitle: 'Configuraciones listas para red hidráulica o remolque a medida',
+      category: 'Intervención fija',
+      title: 'Gabinete en línea',
+      subtitle: 'Configuración lista para red hidráulica contra incendios',
       specs: [
         'Gabinete en acero al carbono rojo: 2 jerricanes F-500 EA, eductor en línea 1½", manguera doble chaqueta 30 m y boquilla en bronce',
-        'Soluciones móviles y remolques diseñados caso a caso según riesgo',
       ],
     },
   ] as F500EquipmentCard[],
