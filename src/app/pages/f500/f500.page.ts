@@ -190,7 +190,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
 
           <article class="photo-card card-elevate">
             <div class="photo-card__media">
-              <img src="assets/images/products/f500-tko-nozzle.jpg" alt="Boquilla dosificadora TKO Nozzle F-500 EA" loading="lazy" />
+              <img src="assets/images/products/f500-tko-nozzle.png" alt="Boquilla dosificadora TKO Nozzle F-500 EA" loading="lazy" />
             </div>
             <div class="photo-card__body">
               <span class="badge badge--green-soft">Accesorio dosificador</span>

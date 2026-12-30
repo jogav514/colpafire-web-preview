@@ -74,7 +74,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     ],
     body: [
       'Un sobrecalentamiento o cortocircuito dentro de un tablero eléctrico o cuarto técnico puede escalar en segundos y detener líneas completas de producción o servicios esenciales, especialmente en horarios sin personal presente.',
-      'La protección localizada autónoma con soluciones Bonpet permite actuar directamente en el foco del conato sin depender de electricidad, baterías ni cableado de detección, evitando falsas alarmas y reduciendo el volumen de agente descargado.',
+      'La protección localizada autónoma con soluciones Bonpet permite actuar directamente en el foco del conato sin depender de electricidad, baterías ni cableado de detección, reduciendo el volumen de agente descargado.',
       'Al emplear una formulación base acuosa sin halones, se protege la integridad de los activos circundantes y se facilita la limpieza posterior para retomar la operación en menor tiempo.',
     ],
     relatedRoute: '/bonpet',
@@ -116,7 +116,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     imageUrl: 'assets/images/novedades/nota-gestion-ambiental.jpg',
     imageAlt: 'Especialista ambiental evaluando calidad de agua junto a instalación industrial sostenible',
     keyPoints: [
-      'Encapsulamiento de hidrocarburos al 3 % para control de derrames y remediación.',
+      'Derrames de combustible: 1 parte de F-500 EA, 8 de combustible y 40 de agua para neutralización y remediación.',
       'Mitigación de olores ofensivos y lavado técnico de superficies al 0,5 % – 1 %.',
       'Formulación 100 % biodegradable compatible con la gestión ambiental responsable.',
     ],

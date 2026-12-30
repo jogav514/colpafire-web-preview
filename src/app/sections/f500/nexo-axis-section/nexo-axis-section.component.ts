@@ -26,6 +26,38 @@ interface MobileUnitRow {
           </p>
         </div>
 
+        <div class="nexo-axis__showcase">
+          <article class="nexo-axis__card">
+            <div class="nexo-axis__media">
+              <img
+                src="assets/images/products/f500-nexo.png"
+                alt="Equipo móvil contra incendios NEXO con F-500 EA de 250 galones sobre base móvil"
+                loading="lazy"
+              />
+            </div>
+            <div class="nexo-axis__caption">
+              <span class="badge badge--green-soft">Base móvil · 250 gal / 1.000 L</span>
+              <h3>NEXO, sobre base móvil</h3>
+              <p>Equipo compacto y reubicable dentro de la instalación con montacargas o elevador manual.</p>
+            </div>
+          </article>
+
+          <article class="nexo-axis__card">
+            <div class="nexo-axis__media">
+              <img
+                src="assets/images/products/f500-axis.png"
+                alt="Equipo móvil contra incendios AXIS con F-500 EA de 250 galones sobre remolque"
+                loading="lazy"
+              />
+            </div>
+            <div class="nexo-axis__caption">
+              <span class="badge badge--orange-soft">Remolque · 250 gal / 1.000 L</span>
+              <h3>AXIS, sobre remolque</h3>
+              <p>Equipo para traslado externo con camioneta u otro vehículo compatible.</p>
+            </div>
+          </article>
+        </div>
+
         <div class="tech-table-wrap">
           <table class="tech-table nexo-axis__table">
             <thead>
@@ -75,6 +107,62 @@ interface MobileUnitRow {
       .nexo-axis__head {
         max-width: 48rem;
         margin-bottom: var(--space-8);
+      }
+
+      .nexo-axis__showcase {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+        margin-bottom: var(--space-8);
+
+        @media (min-width: 768px) {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .nexo-axis__card {
+        border-radius: var(--radius-2xl);
+        background-color: var(--color-white);
+        border: 1px solid var(--border-default);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .nexo-axis__media {
+        height: 16rem;
+        padding: var(--space-5);
+        background: linear-gradient(155deg, #eef6f1 0%, #e4efe8 100%);
+        border-bottom: 1px solid var(--border-default);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        img {
+          max-height: 100%;
+          max-width: 100%;
+          object-fit: contain;
+          filter: drop-shadow(0 14px 20px rgba(8, 36, 27, 0.18));
+        }
+      }
+
+      .nexo-axis__caption {
+        padding: var(--space-5) var(--space-6);
+
+        h3 {
+          margin-top: var(--space-2);
+          font-family: var(--font-display);
+          font-size: var(--text-xl);
+          font-weight: 800;
+          color: var(--text-primary);
+        }
+
+        p {
+          margin-top: var(--space-2);
+          font-size: var(--text-sm);
+          line-height: 1.6;
+          color: var(--text-body);
+        }
       }
 
       .nexo-axis__table th:first-child,

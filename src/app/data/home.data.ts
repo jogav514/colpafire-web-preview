@@ -86,7 +86,7 @@ export const HOME_HERO_SLIDES: HomeHeroSlide[] = [
     primaryCta: { label: 'Conocer F-500 EA', route: '/f-500-ea' },
     secondaryCta: { label: 'Ver dosificaciones', route: '/f-500-ea' },
     highlights: ['Enfriamiento 649 °C a 53 °C', 'Hasta 97 % menos humo y hollín', 'Biodegradable y no corrosivo'],
-    imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
+    imageUrl: 'assets/images/products/f500-tko-nozzle.png',
     imageAlt: 'Boquilla TKO Nozzle para aplicación dosificada de F-500 EA',
   },
   {
@@ -100,7 +100,7 @@ export const HOME_HERO_SLIDES: HomeHeroSlide[] = [
     primaryCta: { label: 'Conocer Bonpet', route: '/bonpet' },
     secondaryCta: { label: 'Cotizar protección', route: '/contacto' },
     highlights: ['Activación térmica automática 85 °C ± 5 °C', 'Sin mantenimiento en ampollas', 'Clases A, B, C, D y K'],
-    imageUrl: 'assets/images/products/bonpet-granada.jpg',
+    imageUrl: 'assets/images/products/bonpet-granada.png',
     imageAlt: 'Granada Bonpet 500 ml para respuesta manual inmediata',
   },
 ];
@@ -138,11 +138,11 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
       'Control de incendios multiclase y riesgos críticos mediante encapsulamiento molecular y respuesta localizada manual o automática.',
     bullets: [
       'Incendios clases A, B, C, D y K',
-      'Baterías de ion litio, paneles solares y transformadores',
+      'Baterías de ion litio y paneles solares (para transformadores, consulte con COLPA)',
       'Control de vapores inflamables y espacios confinados',
     ],
     route: '/f-500-ea',
-    imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
+    imageUrl: 'assets/images/products/f500-tko-nozzle.png',
     imageAlt: 'Equipamiento especializado F-500 EA contra incendios',
   },
   {
@@ -174,7 +174,7 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
       'Limpieza técnica en tanques y espacios confinados',
     ],
     route: '/f-500-ea',
-    imageUrl: 'assets/images/products/bonpet-granada.jpg',
+    imageUrl: 'assets/images/products/bonpet-granada.png',
     imageAlt: 'Soluciones técnicas para seguridad industrial y espacios confinados',
   },
 ];
@@ -196,7 +196,7 @@ export const FEATURED_PRODUCTS: FeaturedProductItem[] = [
     route: '/f-500-ea',
     ctaLabel: 'Ver portafolio F-500 EA',
     accent: 'green',
-    imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
+    imageUrl: 'assets/images/products/f500-tko-nozzle.png',
     imageAlt: 'F-500 EA TKO Nozzle',
   },
   {
@@ -215,7 +215,7 @@ export const FEATURED_PRODUCTS: FeaturedProductItem[] = [
     route: '/bonpet',
     ctaLabel: 'Ver portafolio Bonpet',
     accent: 'orange',
-    imageUrl: 'assets/images/products/bonpet-granada.jpg',
+    imageUrl: 'assets/images/products/bonpet-granada.png',
     imageAlt: 'Granada Bonpet 500 ml',
   },
 ];

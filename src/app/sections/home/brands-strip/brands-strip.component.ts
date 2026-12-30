@@ -61,7 +61,7 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
                 loading="lazy"
               />
               <img
-                src="assets/images/products/bonpet-granada.jpg"
+                src="assets/images/products/bonpet-granada.png"
                 alt="Granada Bonpet 500 ml"
                 loading="lazy"
               />

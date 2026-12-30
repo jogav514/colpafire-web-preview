@@ -82,12 +82,19 @@ export const F500_DATA = {
     },
     {
       rate: '3 %',
-      title: 'Riesgos especiales, hidrocarburos y remediación',
+      title: 'Riesgos especiales y baterías de ion litio',
       applications: [
         'Incendios Clases B, C, D y K',
         'Baterías de ion litio y paneles solares. Para fuegos en transformadores, consulte con COLPA.',
-        'Derrames de combustible: 1 parte de F-500 EA, 8 de combustible y 40 de agua',
         'Remediación de suelos y fuentes hídricas contaminadas por hidrocarburos',
+      ],
+    },
+    {
+      rate: '1 : 8 : 40',
+      title: 'Neutralización de derrames de combustible',
+      applications: [
+        'Derrames de combustible: 1 parte de F-500 EA, 8 de combustible y 40 de agua',
+        'Inertización de vapores inflamables en derrames de hidrocarburos (proporción específica del fabricante, distinta del 3 %)',
       ],
     },
   ] as F500DosageItem[],
@@ -132,7 +139,7 @@ export const F500_DATA = {
         'Alcance chorro 8 m / niebla 4 m · Conexión 1½" NH-NST',
         'Dial de dosificación ajustable: 0 %, 1 % o 3 %',
       ],
-      imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
+      imageUrl: 'assets/images/products/f500-tko-nozzle.png',
     },
     {
       category: 'Incendios profundos',

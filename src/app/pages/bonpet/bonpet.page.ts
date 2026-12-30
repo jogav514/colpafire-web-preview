@@ -30,7 +30,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             <span class="bonpet-hero__eyebrow">{{ data.eyebrow }}</span>
           </div>
 
-          <h1 class="bonpet-hero__title hero-responsive__title">Protección localizada autónoma 24/7 sin falsas alarmas</h1>
+          <h1 class="bonpet-hero__title hero-responsive__title">Protección localizada autónoma 24/7</h1>
           <p class="bonpet-hero__sub hero-responsive__sub">{{ data.intro }}</p>
 
           <div class="bonpet-hero__badges">

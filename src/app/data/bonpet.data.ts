@@ -53,7 +53,7 @@ export const BONPET_DATA = {
       activation: 'Activación manual inmediata desde distancia segura',
       description:
         'Elemento manual, ligero y fácil de lanzar para fuegos incipientes en espacios pequeños o de difícil acceso.',
-      imageUrl: 'assets/images/products/bonpet-granada.jpg',
+      imageUrl: 'assets/images/products/bonpet-granada.png',
       specs: [
         { label: 'Dimensiones / Peso', value: '200 × 60 mm · 600 g' },
         { label: 'Operación', value: 'Manual "toma y lanza"' },

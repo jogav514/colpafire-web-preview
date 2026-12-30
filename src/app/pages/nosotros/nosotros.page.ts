@@ -1,13 +1,14 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { NOSOTROS_DATA } from '../../data/nosotros.data';
+import { ClientsStripComponent } from '../../shared/components/clients-strip/clients-strip.component';
 import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banner.component';
 import { AppIconComponent } from '../../shared/components/icon/icon.component';
 
 @Component({
   selector: 'app-nosotros-page',
   standalone: true,
-  imports: [RouterLink, CtaBannerComponent, AppIconComponent],
+  imports: [RouterLink, ClientsStripComponent, CtaBannerComponent, AppIconComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <!-- Banner editorial fotográfico alineado estrictamente a .site-container -->
@@ -137,6 +138,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       </div>
     </section>
 
+    <app-clients-strip />
     <app-cta-banner />
   `,
   styles: [

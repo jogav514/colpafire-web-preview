@@ -452,33 +452,28 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
         color: var(--color-brand-gold);
       }
 
-      /* Responsive móvil (<= 767px): imagen ocupando el 100 % del fondo igual que en escritorio */
+      /* Responsive móvil (<= 767px): foto apilada arriba (16:10) y texto debajo sin tapar rostros */
       @media (max-width: 767px) {
         .hero-carousel__stage {
-          position: absolute;
-          inset: 0;
-          height: 100%;
+          position: relative;
+          inset: auto;
+          width: 100%;
+          aspect-ratio: 16 / 10;
+          height: auto;
           overflow: hidden;
         }
 
         .hero-carousel__bg-img {
-          object-position: var(--slide-mobile-pos, center center);
+          object-position: var(--slide-mobile-pos, center top);
         }
 
         .hero-carousel__overlay {
-          inset: 0;
-          height: 100%;
-          background: linear-gradient(
-            180deg,
-            rgba(7, 36, 26, 0.42) 0%,
-            rgba(7, 36, 26, 0.7) 52%,
-            rgba(7, 36, 26, 0.86) 100%
-          );
+          display: none;
         }
 
         .hero-carousel__grid {
-          min-height: 31rem;
-          padding-block: 3rem 2.25rem;
+          min-height: auto;
+          padding-block: 1.75rem 2rem;
           gap: 1.25rem;
         }
 
