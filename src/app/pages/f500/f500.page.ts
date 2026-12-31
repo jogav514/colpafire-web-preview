@@ -23,7 +23,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       />
       <div class="f500-hero__overlay hero-responsive__overlay" aria-hidden="true"></div>
 
-      <div class="site-container f500-hero__grid hero-responsive__body">
+      <div class="site-container f500-hero__inner hero-responsive__body">
         <div class="f500-hero__copy">
           <span class="f500-hero__eyebrow">{{ data.eyebrow }}</span>
           <h1 class="f500-hero__title hero-responsive__title">F-500 EA: ciencia molecular para extinción sin flúor</h1>
@@ -50,19 +50,6 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
               <span>Fichas técnicas</span>
             </a>
           </div>
-        </div>
-
-        <div class="f500-hero__showcase hero-responsive__showcase">
-          <img
-            src="assets/images/products/f500-concentrado.png"
-            alt="Bidón oficial concentrado HCT F-500 EA cULus Classified"
-            class="f500-hero__product"
-          />
-          <img
-            src="assets/images/products/f500-extintor-colpa-hero.png"
-            alt="Extintor portátil acero inoxidable COLPA F-500 EA"
-            class="f500-hero__product"
-          />
         </div>
       </div>
     </section>
@@ -342,17 +329,13 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         );
       }
 
-      .f500-hero__grid {
+      .f500-hero__inner {
         position: relative;
         z-index: 2;
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: var(--space-8);
-        align-items: center;
+      }
 
-        @media (min-width: 1024px) {
-          grid-template-columns: 1.2fr 0.8fr;
-        }
+      .f500-hero__copy {
+        max-width: 46rem;
       }
 
       .f500-hero__eyebrow {
@@ -403,23 +386,6 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         display: flex;
         flex-wrap: wrap;
         gap: var(--space-3);
-      }
-
-      .f500-hero__showcase {
-        padding: var(--space-4);
-        border-radius: var(--radius-2xl);
-        background: radial-gradient(circle at center, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0) 72%);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: var(--space-4);
-      }
-
-      .f500-hero__product {
-        max-height: 15.5rem;
-        max-width: 46%;
-        object-fit: contain;
-        filter: drop-shadow(0 16px 24px rgba(0, 0, 0, 0.42)) drop-shadow(0 0 12px rgba(255, 255, 255, 0.24));
       }
 
       .f500-section {
