@@ -157,7 +157,11 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         width: 100%;
         height: 100%;
         object-fit: cover;
-        object-position: 82% 20%;
+        object-position: 92% 20%;
+
+        @media (min-width: 768px) and (max-width: 1199px) {
+          object-position: 100% 20%;
+        }
       }
 
       .about-hero__overlay {
@@ -165,9 +169,10 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         inset: 0;
         background: linear-gradient(
           96deg,
-          rgba(7, 36, 26, 0.94) 0%,
-          rgba(7, 36, 26, 0.82) 48%,
-          rgba(7, 36, 26, 0.24) 100%
+          rgba(7, 36, 26, 0.96) 0%,
+          rgba(7, 36, 26, 0.9) 42%,
+          rgba(7, 36, 26, 0.52) 64%,
+          rgba(7, 36, 26, 0.18) 100%
         );
       }
 
@@ -177,7 +182,11 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       }
 
       .about-hero__content {
-        max-width: 44rem;
+        max-width: 34rem;
+
+        @media (min-width: 1200px) {
+          max-width: 38rem;
+        }
       }
 
       .about-hero__eyebrow {

@@ -20,9 +20,6 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
           <p class="section-lead">
             En COLPA acompañamos a organizaciones industriales, energéticas, comerciales y de infraestructura crítica desde el análisis de la necesidad hasta la selección, suministro y capacitación de la alternativa más efectiva y sostenible.
           </p>
-          <blockquote class="value-quote">
-            “Comprar equipos es solo el primer paso. Con COLPA, usted adquiere soluciones con respaldo técnico diseñadas para proteger vidas, asegurar sus activos y garantizar la continuidad de su operación.”
-          </blockquote>
           <a routerLink="/nosotros" class="btn btn--pill btn--outline-brand">
             <span>Conocer nuestra filosofía</span>
             <app-icon name="arrow-right" [size]="15" />
@@ -77,7 +74,7 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
                   }
                 </ul>
 
-                <a [routerLink]="domain.route" class="domain-card__link">
+                <a [routerLink]="domain.route" [fragment]="domain.fragment" class="domain-card__link">
                   <span>Explorar esta solución</span>
                   <app-icon name="arrow-right" [size]="14" />
                 </a>
@@ -114,17 +111,6 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
         gap: var(--space-4);
       }
 
-      .value-quote {
-        padding: var(--space-4) var(--space-5);
-        border-left: 3.5px solid var(--color-brand-green);
-        background-color: var(--color-brand-green-soft);
-        border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
-        font-size: var(--text-xs);
-        font-weight: 600;
-        line-height: 1.7;
-        color: var(--color-brand-green-darker);
-      }
-
       .pillars-grid {
         display: grid;
         grid-template-columns: 1fr;
@@ -147,7 +133,8 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
         width: 2.75rem;
         height: 2.75rem;
         border-radius: var(--radius-lg);
-        background: var(--gradient-brand);
+        background-color: var(--color-brand-green-darker);
+        border-bottom: 2px solid var(--color-brand-gold);
         color: var(--color-white);
         display: flex;
         align-items: center;

@@ -62,7 +62,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             <span class="section-eyebrow">Cómo funciona la tecnología</span>
             <h2 class="section-heading">Micelas esféricas que neutralizan vapores y calor</h2>
             <p class="science-text">
-              A diferencia de las espumas convencionales que actúan de forma mecánica, F-500 EA modifica las propiedades físico-químicas del agua formando micelas esféricas que encapsulan el combustible, reducen la tensión superficial, detienen los radicales libres y previenen la reignición. Desarrollado y certificado desde 1997.
+              A diferencia de las espumas convencionales que actúan de forma mecánica, F-500 EA modifica las propiedades físico-químicas del agua formando micelas esféricas que encapsulan el combustible, reducen la tensión superficial, detienen los radicales libres y previenen la reignición. Se fabrica desde 1997.
             </p>
           </div>
 
@@ -72,7 +72,6 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
               @for (cert of data.certifications; track cert) {
                 <span class="cert-chip">{{ cert }}</span>
               }
-              <span class="cert-chip">DIN EN2 (SP 83/08)</span>
             </div>
             <a
               [href]="config.resources.certificationsDrive"
@@ -490,7 +489,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         width: 2.7rem;
         height: 2.7rem;
         border-radius: var(--radius-lg);
-        background: var(--gradient-brand);
+        background-color: var(--color-brand-green-darker);
+        border-bottom: 2px solid var(--color-brand-gold);
         color: var(--color-white);
         display: flex;
         align-items: center;
@@ -553,7 +553,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       .dosage-spotlight__rate {
         padding: var(--space-5);
         border-radius: var(--radius-xl);
-        background: var(--gradient-brand);
+        background-color: var(--color-brand-green-darker);
+        border-bottom: 3px solid var(--color-brand-gold);
         color: var(--color-white);
         text-align: center;
 

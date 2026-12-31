@@ -52,7 +52,7 @@ export const BONPET_DATA = {
       name: 'Granada Bonpet 500 ml',
       activation: 'Activación manual inmediata desde distancia segura',
       description:
-        'Elemento manual, ligero y fácil de lanzar para fuegos incipientes en espacios pequeños o de difícil acceso.',
+        'Elemento manual, ligero y fácil de lanzar para fuegos incipientes en espacios pequeños o de difícil acceso. La imagen muestra, de izquierda a derecha: estuche protector, soporte de pared y granada Bonpet.',
       imageUrl: 'assets/images/products/bonpet-granada.jpg',
       specs: [
         { label: 'Dimensiones / Peso', value: '200 × 60 mm · 600 g' },

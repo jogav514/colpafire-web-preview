@@ -20,7 +20,7 @@ export const NOSOTROS_DATA = {
   eyebrow: 'Quiénes somos',
   headline: 'Innovación, sostenibilidad y criterio técnico al servicio de la protección.',
   concept:
-    'COLPA es una marca especializada en soluciones tecnológicas para la atención de emergencias, la gestión de riesgos y el desarrollo de aplicaciones técnicas en entornos industriales y ambientales. Combina capacidad técnica, seguridad operativa y responsabilidad ambiental para ofrecer alternativas más limpias y eficientes, orientadas a la protección de las personas, los activos y el entorno.',
+    'Con sede principal en La Estrella, Antioquia, COLPA es una marca especializada en soluciones tecnológicas para la atención de emergencias, la gestión de riesgos y el desarrollo de aplicaciones técnicas en entornos industriales y ambientales. Combina capacidad técnica, seguridad operativa y responsabilidad ambiental para ofrecer alternativas más limpias y eficientes, orientadas a la protección de las personas, los activos y el entorno en Colombia.',
   commercialApproach:
     'Más que ofrecer productos aislados, estructuramos soluciones acordes con el tipo de riesgo, la criticidad del activo y las condiciones reales de uso, acompañando a nuestros clientes desde la identificación de la necesidad hasta la selección de la alternativa más conveniente.',
   quote:

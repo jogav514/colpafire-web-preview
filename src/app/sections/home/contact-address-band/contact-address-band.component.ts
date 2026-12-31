@@ -36,7 +36,7 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
           </div>
           <h4>Contáctenos</h4>
           <p>
-            <a [href]="'tel:' + config.contact.phoneDisplay.replaceAll(' ', '')" class="address-band__tel">
+            <a [href]="'tel:+' + config.contact.phoneRaw" class="address-band__tel">
               Cel: {{ config.contact.phoneDisplay }}
             </a>
             <span class="address-band__sep" aria-hidden="true"> • </span>

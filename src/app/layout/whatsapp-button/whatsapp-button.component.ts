@@ -31,8 +31,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
     `
       .wa-float {
         position: fixed;
-        right: 0.75rem;
-        bottom: 0.75rem;
+        right: 0.6rem;
+        bottom: 0.6rem;
         z-index: var(--z-floating);
 
         @media (min-width: 640px) {
@@ -50,8 +50,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         color: var(--color-white);
         font-size: var(--text-sm);
         font-weight: 600;
-        width: 2.85rem;
-        height: 2.85rem;
+        width: 2.5rem;
+        height: 2.5rem;
         padding: 0;
         border-radius: var(--radius-full);
         box-shadow: var(--shadow-lg);

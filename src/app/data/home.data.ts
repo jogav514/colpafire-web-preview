@@ -1,19 +1,5 @@
 import { IconName } from '../shared/components/icon/icon.component';
 
-export interface HomeHeroSlide {
-  id: string;
-  eyebrow: string;
-  titlePrefix: string;
-  titleHighlight: string;
-  titleSuffix: string;
-  description: string;
-  primaryCta: { label: string; route: string };
-  secondaryCta: { label: string; route: string };
-  highlights: string[];
-  imageUrl: string;
-  imageAlt: string;
-}
-
 export interface ValuePillarItem {
   icon: IconName;
   title: string;
@@ -28,21 +14,7 @@ export interface SolutionDomainItem {
   description: string;
   bullets: string[];
   route: string;
-  imageUrl: string;
-  imageAlt: string;
-}
-
-export interface FeaturedProductItem {
-  id: string;
-  badge: string;
-  title: string;
-  manufacturer: string;
-  subtitle: string;
-  description: string;
-  specs: string[];
-  route: string;
-  ctaLabel: string;
-  accent: 'green' | 'orange';
+  fragment?: string;
   imageUrl: string;
   imageAlt: string;
 }
@@ -59,51 +31,6 @@ export interface ColpaServiceItem {
   title: string;
   description: string;
 }
-
-export const HOME_HERO_SLIDES: HomeHeroSlide[] = [
-  {
-    id: 'soluciones-integrales',
-    eyebrow: 'Fire Innovation & Green Tech',
-    titlePrefix: 'Soluciones tecnológicas ',
-    titleHighlight: 'sostenibles y seguras',
-    titleSuffix: ' para emergencias e industria',
-    description:
-      'Desarrollamos, integramos y comercializamos tecnologías avanzadas para protección contra incendios, control ambiental y aplicaciones industriales, con respaldo técnico especializado en Colombia.',
-    primaryCta: { label: 'Explorar soluciones', route: '/f-500-ea' },
-    secondaryCta: { label: 'Solicitar asesoría', route: '/contacto' },
-    highlights: ['100 % Libre de Flúor / PFAS', 'NFPA 18A · Sin Halones', 'Acompañamiento técnico integral'],
-    imageUrl: 'assets/images/products/ambiental-forestal.jpg',
-    imageAlt: 'Respuesta sostenible y protección ambiental con soluciones COLPA',
-  },
-  {
-    id: 'f500-encapsulador',
-    eyebrow: 'Hazard Control Technologies — EE.UU.',
-    titlePrefix: 'F-500 EA: ',
-    titleHighlight: 'tecnología encapsuladora',
-    titleSuffix: ' 100 % libre de flúor',
-    description:
-      'Agente encapsulador que cumple NFPA 18A. Control rápido de incendios multiclase, baterías de ion litio, derrames de hidrocarburos, olores ofensivos y descontaminación industrial.',
-    primaryCta: { label: 'Conocer F-500 EA', route: '/f-500-ea' },
-    secondaryCta: { label: 'Ver dosificaciones', route: '/f-500-ea' },
-    highlights: ['Enfriamiento 649 °C a 53 °C', 'Hasta 97 % menos humo y hollín', 'Biodegradable y no corrosivo'],
-    imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
-    imageAlt: 'Boquilla TKO Nozzle para aplicación dosificada de F-500 EA',
-  },
-  {
-    id: 'bonpet-localizada',
-    eyebrow: 'Bonpet Systems d.o.o. — Eslovenia, UE',
-    titlePrefix: 'Bonpet: ',
-    titleHighlight: 'protección localizada',
-    titleSuffix: ' manual y automática',
-    description:
-      'Solución europea base acuosa sin halones para respuesta inicial inmediata en tableros eléctricos (hasta 1.000 V), cuartos técnicos, cocinas, vehículos y espacios cerrados.',
-    primaryCta: { label: 'Conocer Bonpet', route: '/bonpet' },
-    secondaryCta: { label: 'Cotizar protección', route: '/contacto' },
-    highlights: ['Activación térmica automática 85 °C ± 5 °C', 'Sin mantenimiento en ampollas', 'Clases A, B, C, D y K'],
-    imageUrl: 'assets/images/products/bonpet-granada.jpg',
-    imageAlt: 'Granada Bonpet 500 ml para respuesta manual inmediata',
-  },
-];
 
 export const VALUE_PILLARS: ValuePillarItem[] = [
   {
@@ -174,49 +101,9 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
       'Limpieza técnica en tanques y espacios confinados',
     ],
     route: '/f-500-ea',
+    fragment: 'aplicaciones-industriales',
     imageUrl: 'assets/images/editorial/solucion-industrial.jpg',
     imageAlt: 'Operador con casco, careta facial y traje impermeable aplicando F-500 EA con boquilla TKO Nozzle en lavado técnico de tanques industriales',
-  },
-];
-
-export const FEATURED_PRODUCTS: FeaturedProductItem[] = [
-  {
-    id: 'f500-ea',
-    badge: 'Hazard Control Technologies · EE.UU.',
-    title: 'F-500 EA',
-    manufacturer: 'Agente Encapsulador · NFPA 18A',
-    subtitle: '100 % Libre de Flúor · Libre de PFAS · Biodegradable',
-    description:
-      'Tecnología de encapsulamiento molecular que enfría rápidamente, interrumpe los radicales libres y reduce drásticamente el humo, los carcinógenos y el riesgo de reignición.',
-    specs: [
-      'Concentrado en Jerrican (1 / 5 gal), Bidón (55 gal) e IBC (250 gal)',
-      'Portátiles (0,8 a 3,5 gal), ruedas (10 gal), mochila batería 20 L',
-      'Accesorios TKO Nozzle, Piercing Rod System y gabinetes en línea',
-    ],
-    route: '/f-500-ea',
-    ctaLabel: 'Ver portafolio F-500 EA',
-    accent: 'green',
-    imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
-    imageAlt: 'F-500 EA TKO Nozzle',
-  },
-  {
-    id: 'bonpet',
-    badge: 'Bonpet Systems d.o.o. · Eslovenia, UE',
-    title: 'Bonpet',
-    manufacturer: 'Protección Localizada Manual y Automática',
-    subtitle: 'Base Acuosa · Sin Halones · Hasta 1.000 V',
-    description:
-      'Solución compacta y confiable que redefine la respuesta inicial en cuartos técnicos, tableros eléctricos, cocinas, vehículos y maquinaria sin dañar los equipos circundantes.',
-    specs: [
-      'Ampolla automática 600 ml (activación 85 °C ± 5 °C, 5 años sin mantenimiento)',
-      'Sistemas automáticos B6 (6 L) y B12 (12 L) con bulbo de 68 °C',
-      'Extintores portátiles BFE 2 L / 6 L y Granada manual 500 ml',
-    ],
-    route: '/bonpet',
-    ctaLabel: 'Ver portafolio Bonpet',
-    accent: 'orange',
-    imageUrl: 'assets/images/products/bonpet-granada.jpg',
-    imageAlt: 'Granada Bonpet 500 ml',
   },
 ];
 

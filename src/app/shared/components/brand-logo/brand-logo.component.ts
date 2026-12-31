@@ -65,17 +65,12 @@ import { ChangeDetectionStrategy, Component, computed, input } from '@angular/co
   ],
 })
 export class BrandLogoComponent {
-  readonly variant = input<'light' | 'dark' | 'mono-light'>('light');
+  readonly variant = input<'light' | 'dark'>('light');
   readonly compact = input<boolean>(false);
 
-  protected readonly logoSrc = computed(() => {
-    switch (this.variant()) {
-      case 'dark':
-        return 'assets/images/brand/colpa-logo-white.png';
-      case 'mono-light':
-        return 'assets/images/brand/colpa-logo-black.png';
-      default:
-        return 'assets/images/brand/colpa-logo-color.png';
-    }
-  });
+  protected readonly logoSrc = computed(() =>
+    this.variant() === 'dark'
+      ? 'assets/images/brand/colpa-logo-white.png'
+      : 'assets/images/brand/colpa-logo-color.png'
+  );
 }

@@ -62,8 +62,8 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
     primaryCta: { label: 'Explorar Bonpet', route: '/bonpet' },
     secondaryCta: { label: 'Cotizar protección', route: '/contacto' },
     imageUrl: 'assets/images/editorial/hero-bonpet-localized.jpg',
-    imageAlt: 'Cocina industrial en acero inoxidable con ampolla térmica de protección localizada autónoma',
-    mobilePos: '76% 32%',
+    imageAlt: 'Cocina moderna con ampolla automática Bonpet instalada en soporte horizontal',
+    mobilePos: '30% 32%',
     highlightTag: 'Respuesta limpia',
     highlightDetail: 'Activación térmica a 85 °C ± 5 °C · 5 años sin mantenimiento en ampollas',
   },
@@ -490,6 +490,7 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
         .hero-carousel__actions {
           margin-top: 1.25rem;
           width: 100%;
+          padding-right: 3.1rem;
 
           .btn {
             width: 100%;

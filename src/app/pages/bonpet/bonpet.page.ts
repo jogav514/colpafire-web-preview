@@ -12,10 +12,10 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <!-- Banner arquitectónico europeo alineado estrictamente a .site-container -->
-    <section class="bonpet-hero hero-responsive" style="--hero-mobile-pos: 76% 32%; --hero-fade-bg: #111614">
+    <section class="bonpet-hero hero-responsive" style="--hero-mobile-pos: 30% 32%; --hero-fade-bg: #111614">
       <img
         src="assets/images/editorial/hero-bonpet-localized.jpg"
-        alt="Cocina industrial moderna protegida con dispositivo autónomo de extinción localizada"
+        alt="Cocina moderna protegida con ampolla automática Bonpet instalada en soporte horizontal"
         class="bonpet-hero__bg hero-responsive__bg"
         loading="eager"
       />
@@ -202,6 +202,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         width: 100%;
         height: 100%;
         object-fit: cover;
+        object-position: 30% 32%;
       }
 
       .bonpet-hero__overlay {
