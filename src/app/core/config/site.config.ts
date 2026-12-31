@@ -34,6 +34,8 @@ export const SITE_CONFIG = {
     schedule: 'Lunes a Viernes 8:00 AM - 5:30 PM',
     mapEmbedUrl:
       'https://www.google.com/maps?q=Calle+92+B+Sur+%2349-76,+La+Estrella,+Antioquia,+Colombia&output=embed',
+    mapExternalUrl:
+      'https://www.google.com/maps/search/?api=1&query=Calle+92+B+Sur+%2349-76,+La+Estrella,+Antioquia,+Colombia',
   },
   social: {
     facebook: 'https://www.facebook.com/Colpa-Fire-Innovation-358788461879826',

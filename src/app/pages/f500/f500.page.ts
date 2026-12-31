@@ -59,7 +59,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
             class="f500-hero__product"
           />
           <img
-            src="assets/images/products/f500-extintor-colpa.png"
+            src="assets/images/products/f500-extintor-colpa-hero.png"
             alt="Extintor portátil acero inoxidable COLPA F-500 EA"
             class="f500-hero__product"
           />
@@ -190,7 +190,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
 
           <article class="photo-card card-elevate">
             <div class="photo-card__media">
-              <img src="assets/images/products/f500-tko-nozzle.png" alt="Boquilla dosificadora TKO Nozzle F-500 EA" loading="lazy" />
+              <img src="assets/images/products/f500-tko-nozzle.jpg" alt="Boquilla dosificadora TKO Nozzle F-500 EA" loading="lazy" />
             </div>
             <div class="photo-card__body">
               <span class="badge badge--green-soft">Accesorio dosificador</span>
@@ -254,7 +254,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         <article class="forest-banner">
           <img
             src="assets/images/products/ambiental-forestal.jpg"
-            alt="Entorno forestal y vegetación para control de incendios y protección ambiental"
+            alt="Brigadista forestal operando sistema portátil a batería tipo mochila de 20 litros con F-500 EA"
             loading="lazy"
           />
           <div class="forest-banner__content">

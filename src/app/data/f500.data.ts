@@ -139,7 +139,7 @@ export const F500_DATA = {
         'Alcance chorro 8 m / niebla 4 m · Conexión 1½" NH-NST',
         'Dial de dosificación ajustable: 0 %, 1 % o 3 %',
       ],
-      imageUrl: 'assets/images/products/f500-tko-nozzle.png',
+      imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
     },
     {
       category: 'Incendios profundos',

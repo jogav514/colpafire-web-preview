@@ -42,7 +42,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       'Por qué la industria está migrando de espumas fluoradas tradicionales hacia agentes encapsuladores biodegradables que cumplen NFPA 18A.',
     imageUrl: 'assets/images/novedades/nota-libre-pfas.jpg',
-    imageAlt: 'Sistema moderno de supresión limpia libre de flúor en entorno industrial',
+    imageAlt: 'Brigadista con EPP completo descargando extintor portátil F-500 EA libre de flúor sobre fuego industrial',
     keyPoints: [
       'Cero flúor y libre de PFAS: protege la salud de brigadas y fuentes hídricas.',
       'Encapsulamiento molecular que reduce humo, hollín y riesgo de reignición.',
@@ -66,7 +66,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       'Cómo prevenir paradas críticas de operación mediante dispositivos de activación térmica autónoma sin energía eléctrica ni polvos abrasivos.',
     imageUrl: 'assets/images/novedades/nota-tableros-electricos.jpg',
-    imageAlt: 'Ingeniero inspeccionando tableros eléctricos en sala técnica industrial moderna',
+    imageAlt: 'Técnico con casco, careta y guantes dieléctricos inspeccionando tablero eléctrico protegido con ampolla automática Bonpet',
     keyPoints: [
       'Activación térmica autónoma a 85 °C ± 5 °C en ampollas y a 68 °C estándar en sistemas B6/B12.',
       'Uso en presencia de equipos eléctricos hasta 1.000 V bajo condiciones del fabricante.',
@@ -90,7 +90,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       'Claves técnicas para el enfriamiento rápido y la mitigación de fuga térmica en flotas eléctricas, electrolineras y cuartos de baterías.',
     imageUrl: 'assets/images/novedades/nota-baterias-litio.jpg',
-    imageAlt: 'Estación moderna de carga eléctrica y módulos de almacenamiento energético BESS',
+    imageAlt: 'Bombero con equipo SCBA aplicando niebla fina de F-500 EA sobre módulo de baterías de ion litio en fuga térmica',
     keyPoints: [
       'El enfriamiento profundo es determinante para frenar la propagación entre celdas.',
       'Reducción de tensión superficial para penetrar en puntos de alta temperatura.',

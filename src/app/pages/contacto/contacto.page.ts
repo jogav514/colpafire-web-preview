@@ -50,7 +50,9 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
                 <div class="contact-list__icon"><app-icon name="map-pin" [size]="18" /></div>
                 <div>
                   <strong>Sede principal</strong>
-                  <span>{{ config.contact.address }}</span>
+                  <a [href]="config.contact.mapExternalUrl" target="_blank" rel="noopener noreferrer">
+                    {{ config.contact.address }}
+                  </a>
                 </div>
               </li>
             </ul>

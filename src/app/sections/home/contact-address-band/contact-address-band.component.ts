@@ -15,7 +15,11 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
             <app-icon name="map-pin" [size]="20" />
           </div>
           <h4>Dirección</h4>
-          <p>{{ config.contact.address }}</p>
+          <p>
+            <a [href]="config.contact.mapExternalUrl" target="_blank" rel="noopener noreferrer" class="address-band__mail">
+              {{ config.contact.address }}
+            </a>
+          </p>
         </div>
 
         <div class="address-band__item">

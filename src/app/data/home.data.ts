@@ -86,7 +86,7 @@ export const HOME_HERO_SLIDES: HomeHeroSlide[] = [
     primaryCta: { label: 'Conocer F-500 EA', route: '/f-500-ea' },
     secondaryCta: { label: 'Ver dosificaciones', route: '/f-500-ea' },
     highlights: ['Enfriamiento 649 °C a 53 °C', 'Hasta 97 % menos humo y hollín', 'Biodegradable y no corrosivo'],
-    imageUrl: 'assets/images/products/f500-tko-nozzle.png',
+    imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
     imageAlt: 'Boquilla TKO Nozzle para aplicación dosificada de F-500 EA',
   },
   {
@@ -100,7 +100,7 @@ export const HOME_HERO_SLIDES: HomeHeroSlide[] = [
     primaryCta: { label: 'Conocer Bonpet', route: '/bonpet' },
     secondaryCta: { label: 'Cotizar protección', route: '/contacto' },
     highlights: ['Activación térmica automática 85 °C ± 5 °C', 'Sin mantenimiento en ampollas', 'Clases A, B, C, D y K'],
-    imageUrl: 'assets/images/products/bonpet-granada.png',
+    imageUrl: 'assets/images/products/bonpet-granada.jpg',
     imageAlt: 'Granada Bonpet 500 ml para respuesta manual inmediata',
   },
 ];
@@ -142,8 +142,8 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
       'Control de vapores inflamables y espacios confinados',
     ],
     route: '/f-500-ea',
-    imageUrl: 'assets/images/products/f500-tko-nozzle.png',
-    imageAlt: 'Equipamiento especializado F-500 EA contra incendios',
+    imageUrl: 'assets/images/editorial/solucion-incendios.jpg',
+    imageAlt: 'Brigadista con equipo SCBA aplicando F-500 EA con boquilla dosificadora TKO Nozzle sobre fuego industrial',
   },
   {
     code: '02',
@@ -158,8 +158,8 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
       'Remediación de suelos y fuentes hídricas contaminadas',
     ],
     route: '/f-500-ea',
-    imageUrl: 'assets/images/products/ambiental-forestal.jpg',
-    imageAlt: 'Aplicación ambiental limpia con F-500 EA para control de derrames y remediación',
+    imageUrl: 'assets/images/editorial/solucion-ambiental.jpg',
+    imageAlt: 'Operador con EPP completo aplicando F-500 EA con boquilla TKO Nozzle sobre derrame contenido con barreras amarillas en planta industrial',
   },
   {
     code: '03',
@@ -174,8 +174,8 @@ export const SOLUTION_DOMAINS: SolutionDomainItem[] = [
       'Limpieza técnica en tanques y espacios confinados',
     ],
     route: '/f-500-ea',
-    imageUrl: 'assets/images/products/bonpet-granada.png',
-    imageAlt: 'Soluciones técnicas para seguridad industrial y espacios confinados',
+    imageUrl: 'assets/images/editorial/solucion-industrial.jpg',
+    imageAlt: 'Operador con casco, careta facial y traje impermeable aplicando F-500 EA con boquilla TKO Nozzle en lavado técnico de tanques industriales',
   },
 ];
 
@@ -196,7 +196,7 @@ export const FEATURED_PRODUCTS: FeaturedProductItem[] = [
     route: '/f-500-ea',
     ctaLabel: 'Ver portafolio F-500 EA',
     accent: 'green',
-    imageUrl: 'assets/images/products/f500-tko-nozzle.png',
+    imageUrl: 'assets/images/products/f500-tko-nozzle.jpg',
     imageAlt: 'F-500 EA TKO Nozzle',
   },
   {
@@ -215,7 +215,7 @@ export const FEATURED_PRODUCTS: FeaturedProductItem[] = [
     route: '/bonpet',
     ctaLabel: 'Ver portafolio Bonpet',
     accent: 'orange',
-    imageUrl: 'assets/images/products/bonpet-granada.png',
+    imageUrl: 'assets/images/products/bonpet-granada.jpg',
     imageAlt: 'Granada Bonpet 500 ml',
   },
 ];

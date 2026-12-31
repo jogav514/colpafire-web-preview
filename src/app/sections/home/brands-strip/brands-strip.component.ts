@@ -61,7 +61,7 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
                 loading="lazy"
               />
               <img
-                src="assets/images/products/bonpet-granada.png"
+                src="assets/images/products/bonpet-granada.jpg"
                 alt="Granada Bonpet 500 ml"
                 loading="lazy"
               />
@@ -159,8 +159,8 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
 
       .brand-panel__media {
         height: 15.5rem;
-        background: linear-gradient(155deg, #eef6f1 0%, #e4efe8 100%);
-        border-bottom: 1px solid var(--border-default);
+        background-color: var(--color-white);
+        border-bottom: 1px solid var(--color-slate-100);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -171,7 +171,6 @@ import { AppIconComponent } from '../../../shared/components/icon/icon.component
           max-height: 100%;
           max-width: 44%;
           object-fit: contain;
-          filter: drop-shadow(0 12px 18px rgba(8, 36, 27, 0.16));
         }
       }
 

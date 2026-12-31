@@ -24,9 +24,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       <div class="site-container bonpet-hero__inner hero-responsive__body">
         <div class="bonpet-hero__content">
           <div class="bonpet-hero__brand-row">
-            <div class="bonpet-logo-pill">
-              <img src="assets/images/brand/logo-bonpet.png" alt="Logo oficial Bonpet Systems" />
-            </div>
+            <img src="assets/images/brand/logo-bonpet-white.png" alt="Logo oficial Bonpet Systems" class="bonpet-logo-dark" />
             <span class="bonpet-hero__eyebrow">{{ data.eyebrow }}</span>
           </div>
 
@@ -234,15 +232,11 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         margin-bottom: var(--space-5);
       }
 
-      .bonpet-logo-pill {
-        padding: 0.45rem 0.9rem;
-        border-radius: var(--radius-lg);
-        background-color: rgba(255, 255, 255, 0.96);
-
-        img {
-          height: 1.75rem;
-          width: auto;
-        }
+      .bonpet-logo-dark {
+        height: 2.3rem;
+        width: auto;
+        object-fit: contain;
+        filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
       }
 
       .bonpet-hero__eyebrow,
@@ -388,8 +382,8 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
       .line-card__media {
         height: 14rem;
         padding: var(--space-5);
-        background: linear-gradient(155deg, #eef6f1 0%, #e4efe8 100%);
-        border-bottom: 1px solid var(--border-default);
+        background-color: var(--color-white);
+        border-bottom: 1px solid var(--color-slate-100);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -398,7 +392,6 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
           max-height: 100%;
           max-width: 100%;
           object-fit: contain;
-          filter: drop-shadow(0 12px 18px rgba(8, 36, 27, 0.16));
         }
       }
 

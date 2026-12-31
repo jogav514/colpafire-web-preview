@@ -369,8 +369,8 @@
 .photo-card__media {
   height: 14rem;
   padding: var(--space-5);
-  background: linear-gradient(155deg, #eef6f1 0%, #e4efe8 100%);
-  border-bottom: 1px solid var(--border-default);
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-slate-100);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -379,7 +379,6 @@
     max-height: 100%;
     max-width: 100%;
     object-fit: contain;
-    filter: drop-shadow(0 12px 18px rgba(8, 36, 27, 0.16));
   }
 }
 
