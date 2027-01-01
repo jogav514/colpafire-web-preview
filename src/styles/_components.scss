@@ -31,7 +31,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--color-brand-green);
+  color: var(--color-brand-green-aa);
 }
 
 .section-eyebrow--orange {
@@ -98,12 +98,12 @@
 }
 
 .btn--primary {
-  background-color: var(--color-brand-green);
+  background-color: var(--color-brand-green-aa);
   color: var(--color-white);
   box-shadow: var(--shadow-brand);
 
   &:hover {
-    background-color: var(--color-brand-green-dark);
+    background-color: var(--color-brand-green-darker);
     transform: translateY(-1px);
   }
 }
@@ -219,7 +219,7 @@
 .badge--orange-soft,
 .badge--red-soft {
   background-color: var(--color-brand-orange-soft);
-  color: var(--color-brand-orange);
+  color: var(--color-brand-orange-aa);
   border: 1px solid var(--color-brand-orange-border);
 }
 

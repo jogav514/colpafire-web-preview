@@ -13,6 +13,7 @@ interface DynamicHeroSlide {
   secondaryCta: { label: string; route: string };
   imageUrl: string;
   imageAlt: string;
+  desktopPos?: string;
   mobilePos: string;
   highlightTag: string;
   highlightDetail: string;
@@ -62,8 +63,9 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
     primaryCta: { label: 'Explorar Bonpet', route: '/bonpet' },
     secondaryCta: { label: 'Cotizar protección', route: '/contacto' },
     imageUrl: 'assets/images/editorial/hero-bonpet-localized.jpg',
-    imageAlt: 'Cocina moderna con ampolla automática Bonpet instalada en soporte horizontal',
-    mobilePos: '30% 32%',
+    imageAlt: 'Ampolla automática Bonpet instalada horizontalmente dentro de un tablero eléctrico',
+    desktopPos: '80% center',
+    mobilePos: '75% center',
     highlightTag: 'Respuesta limpia',
     highlightDetail: 'Activación térmica a 85 °C ± 5 °C · 5 años sin mantenimiento en ampollas',
   },
@@ -91,6 +93,7 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
               [src]="s.imageUrl"
               [alt]="s.imageAlt"
               class="hero-carousel__bg-img"
+              [style.--slide-desktop-pos]="s.desktopPos ?? 'center 32%'"
               [style.--slide-mobile-pos]="s.mobilePos"
               [attr.loading]="idx === 0 ? 'eager' : 'lazy'"
             />
@@ -236,7 +239,7 @@ const HERO_SLIDES: DynamicHeroSlide[] = [
         width: 100%;
         height: 100%;
         object-fit: cover;
-        object-position: center 32%;
+        object-position: var(--slide-desktop-pos, center 32%);
       }
 
       /* Degradado direccional más luminoso: texto legible a la izquierda, foto viva a la derecha */

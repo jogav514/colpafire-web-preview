@@ -11,20 +11,20 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
   imports: [RouterLink, ClientsStripComponent, CtaBannerComponent, AppIconComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <!-- Banner editorial fotográfico alineado estrictamente a .site-container -->
-    <section class="about-hero hero-responsive" style="--hero-mobile-pos: 62% 24%">
+    <!-- Banner editorial fotográfico: apilado en < 1200px para proteger rostros, horizontal en >= 1200px -->
+    <section class="about-hero">
       <img
         src="assets/images/editorial/nosotros-ingenieria.jpg"
         alt="Equipo de ingeniería técnica evaluando soluciones sostenibles de seguridad industrial"
-        class="about-hero__bg hero-responsive__bg"
+        class="about-hero__bg"
         loading="eager"
       />
-      <div class="about-hero__overlay hero-responsive__overlay" aria-hidden="true"></div>
-      <div class="site-container about-hero__inner hero-responsive__body">
+      <div class="about-hero__overlay" aria-hidden="true"></div>
+      <div class="site-container about-hero__inner">
         <div class="about-hero__content">
           <span class="about-hero__eyebrow">{{ data.eyebrow }}</span>
-          <h1 class="about-hero__title hero-responsive__title">{{ data.headline }}</h1>
-          <p class="about-hero__sub hero-responsive__sub">
+          <h1 class="about-hero__title">{{ data.headline }}</h1>
+          <p class="about-hero__sub">
             Combinamos capacidad técnica, seguridad operativa y responsabilidad ambiental para proteger personas, activos y continuidad empresarial en Colombia.
           </p>
         </div>
@@ -148,41 +148,59 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         overflow: hidden;
         background-color: var(--surface-forest);
         color: var(--color-white);
-        padding-block: clamp(4rem, 7vw, 6rem);
+        padding-block: 0;
+
+        @media (min-width: 1200px) {
+          padding-block: clamp(4rem, 7vw, 6rem);
+        }
       }
 
       .about-hero__bg {
-        position: absolute;
-        inset: 0;
+        display: block;
         width: 100%;
-        height: 100%;
+        aspect-ratio: 16 / 9;
+        height: auto;
         object-fit: cover;
-        object-position: 92% 20%;
+        object-position: center 20%;
 
-        @media (min-width: 768px) and (max-width: 1199px) {
-          object-position: 100% 20%;
+        @media (min-width: 1200px) {
+          position: absolute;
+          inset: 0;
+          aspect-ratio: auto;
+          height: 100%;
+          object-position: 92% 20%;
         }
       }
 
       .about-hero__overlay {
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(
-          96deg,
-          rgba(7, 36, 26, 0.96) 0%,
-          rgba(7, 36, 26, 0.9) 42%,
-          rgba(7, 36, 26, 0.52) 64%,
-          rgba(7, 36, 26, 0.18) 100%
-        );
+        display: none;
+
+        @media (min-width: 1200px) {
+          display: block;
+          position: absolute;
+          inset: 0;
+          background: linear-gradient(
+            96deg,
+            rgba(7, 36, 26, 0.96) 0%,
+            rgba(7, 36, 26, 0.9) 42%,
+            rgba(7, 36, 26, 0.52) 64%,
+            rgba(7, 36, 26, 0.18) 100%
+          );
+        }
       }
 
       .about-hero__inner {
         position: relative;
         z-index: 2;
+        padding-block: var(--space-8) var(--space-10);
+
+        @media (min-width: 1200px) {
+          padding-block: 0;
+        }
       }
 
       .about-hero__content {
-        max-width: 34rem;
+        max-width: 44rem;
 
         @media (min-width: 1200px) {
           max-width: 38rem;

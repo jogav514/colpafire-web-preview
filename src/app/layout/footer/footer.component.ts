@@ -149,7 +149,7 @@ import { AppIconComponent } from '../../shared/components/icon/icon.component';
         margin-top: var(--space-3);
         font-size: 11px;
         font-weight: 600;
-        color: var(--text-muted);
+        color: #595959;
       }
 
       .site-footer__heading {
